@@ -6,11 +6,21 @@
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @base <https://www.w3id.org/DWprov#> .
 
 <https://www.w3id.org/DWprov#> rdf:type owl:Ontology ;
                                 owl:versionIRI <https://www.w3id.org/DWprov/0.1.0> ;
-                                owl:imports <http://www.w3.org/ns/prov-o-20130430> .
+                                owl:imports <http://www.w3.org/ns/prov-o-20130430> ;
+                               dcterms:creator "Sascha Genehr" ,
+                                               "Tanja Auge" ,
+                                               "Frank Krüger" ,
+                                               "Max Schröder" ;
+                               dcterms:hasVersion "0.1.0" ;
+                               dcterms:license "This work is distributed under a Creative Commons Attribution License: https://creativecommons.org/licenses/by/4.0/"@en ;
+                               dcterms:title "DWprov"@en ;
+                               rdfs:comment "description"@en .
+
 
 #################################################################
 #    Annotation properties
@@ -48,20 +58,6 @@
                                              rdfs:label "imported from"@en .
 
 
-###  http://purl.obolibrary.org/obo/RO_0001900
-<http://purl.obolibrary.org/obo/RO_0001900> rdf:type owl:AnnotationProperty ;
-                                            rdfs:label "temporal interpretation" .
-
-
-###  http://purl.obolibrary.org/obo/RO_0040042
-<http://purl.obolibrary.org/obo/RO_0040042> rdf:type owl:AnnotationProperty ;
-                                            rdfs:label "is homeomorphic for" .
-
-
-###  http://www.geneontology.org/formats/oboInOwl#inSubset
-<http://www.geneontology.org/formats/oboInOwl#inSubset> rdf:type owl:AnnotationProperty ;
-                                                        rdfs:label "in_subset" .
-
 
 ###  http://www.w3.org/ns/prov#category
 prov:category rdf:type owl:AnnotationProperty .
@@ -97,6 +93,13 @@ prov:n rdf:type owl:AnnotationProperty .
 
 ###  http://www.w3.org/ns/prov#sharesDefinitionWith
 prov:sharesDefinitionWith rdf:type owl:AnnotationProperty .
+
+###  http://purl.org/dc/terms/creator
+dcterms:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/hasVersion
+dcterms:hasVersion rdf:type owl:AnnotationProperty .
 
 
 #################################################################
