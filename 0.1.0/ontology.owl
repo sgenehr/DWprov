@@ -1,0 +1,604 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://www.w3id.org/DWprov#"
+     xml:base="https://www.w3id.org/DWprov"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:DWprov="https://www.w3id.org/DWprov#">
+    <owl:Ontology rdf:about="https://www.w3id.org/DWprov#">
+        <owl:versionIRI rdf:resource="https://www.w3id.org/DWprov/0.1.0"/>
+        <owl:imports rdf:resource="http://www.w3.org/ns/prov-o-20130430"/>
+        <terms:abstract xml:lang="en">abstract</terms:abstract>
+        <terms:creator>Frank Krüger</terms:creator>
+        <terms:creator>Max Schröder</terms:creator>
+        <terms:creator>Sascha Genehr</terms:creator>
+        <terms:creator>Tanja Auge</terms:creator>
+        <terms:hasVersion>0.1.0</terms:hasVersion>
+        <terms:license xml:lang="en">This work is distributed under a Creative Commons Attribution License: https://creativecommons.org/licenses/by/4.0/</terms:license>
+        <terms:title xml:lang="en">DWprov</terms:title>
+        <vann:preferredNamespacePrefix>DWprov</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/DWprov#</vann:preferredNamespaceUri>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000111 -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000111">
+        <rdfs:label xml:lang="en">editor preferred term</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000112 -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000112">
+        <rdfs:label xml:lang="en">example of usage</rdfs:label>
+        <rdfs:label>example of usage</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115">
+        <rdfs:label xml:lang="en">definition</rdfs:label>
+        <rdfs:label>definition</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000116 -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000116">
+        <rdfs:label xml:lang="en">editor note</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000118 -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000118">
+        <rdfs:label xml:lang="en">alternative label</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000412 -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000412">
+        <rdfs:label xml:lang="en">imported from</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/abstract -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/abstract"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/hasVersion -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/hasVersion"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#category -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#category"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#component -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#component"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#constraints -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#constraints"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#definition -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#definition"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#dm -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#dm"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#editorialNote -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#editorialNote"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#inverse -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#inverse"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#n -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#n"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#sharesDefinitionWith -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/prov#sharesDefinitionWith"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://schema.org/hasPart -->
+
+
+    <owl:ObjectProperty rdf:about="http://schema.org/hasPart"/>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#atLocation -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.w3.org/ns/prov#atLocation">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <obo:IAO_0000412>http://www.w3.org/ns/prov-o-20130430</obo:IAO_0000412>
+        <rdfs:comment xml:lang="en">The Location of any resource.</rdfs:comment>
+        <rdfs:comment>This property has multiple RDFS domains to suit multiple OWL Profiles. See &lt;a href=&quot;#owl-profile&quot;&gt;PROV-O OWL Profile&lt;/a&gt;.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov-o#"/>
+        <rdfs:label>atLocation</rdfs:label>
+        <prov:category>expanded</prov:category>
+        <prov:editorialNote xml:lang="en">The naming of prov:atLocation parallels prov:atTime, and is not named prov:hadLocation to avoid conflicting with the convention that prov:had* properties are used on prov:Influence classes.</prov:editorialNote>
+        <prov:editorialNote xml:lang="en">This property is not functional because the many values could be at a variety of granularies (In this building, in this room, in that chair).</prov:editorialNote>
+        <prov:inverse>locationOf</prov:inverse>
+        <prov:sharesDefinitionWith rdf:resource="http://www.w3.org/ns/prov#Location"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#hasHowDataProvenance -->
+
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/DWprov#hasHowDataProvenance">
+        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/DWprov#hasProvenance"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/DWprov#ProvenancePolynomial"/>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:range>
+        <rdfs:comment>This property links a result of a database query with the how data provenance information.
+The how provenance is expected to be a node of type :ProvenancePolynomial containing the provenance information in the form of a string linked by the prov:value data property.</rdfs:comment>
+        <rdfs:label>hasHowDataProvenance</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#hasProvenance -->
+
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/DWprov#hasProvenance">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://www.w3id.org/DWprov#DatabaseQuery"/>
+        <rdfs:label>hasProvenance</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#hasWhereDataProvenance -->
+
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/DWprov#hasWhereDataProvenance">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/prov#atLocation"/>
+        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/DWprov#hasProvenance"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/DWprov#DatabaseLocation"/>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:range>
+        <rdfs:comment>This property links a result of a database query with the where data provenance information.
+The where provenance is expected to be a node of type :DatabaseLocation containing the provenance information in the form of a string linked by the prov:value data property.</rdfs:comment>
+        <rdfs:label>hasWhereDataProvenance</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#hasWhyDataProvenance -->
+
+
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/DWprov#hasWhyDataProvenance">
+        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/DWprov#hasProvenance"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/DWprov#WitnessBase"/>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:range>
+        <rdfs:comment>This property links a result of a database query with the why data provenance information.
+The why provenance is expected to be a node of type :WitnessBase containing the provenance information in the form of a string linked by the prov:value data property.</rdfs:comment>
+        <rdfs:label>hasWhyDataProvenance</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/ns/prov#value -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.w3.org/ns/prov#value">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <obo:IAO_0000412>http://www.w3.org/ns/prov-o-20130430</obo:IAO_0000412>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov-o#"/>
+        <rdfs:label>value</rdfs:label>
+        <prov:category>expanded</prov:category>
+        <prov:component>entities-activities</prov:component>
+        <prov:definition xml:lang="en">Provides a value that is a direct representation of an entity.</prov:definition>
+        <prov:dm rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-attribute-value</prov:dm>
+        <prov:editorialNote xml:lang="en">This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, &apos;may be used in describing structured values&apos;).</prov:editorialNote>
+        <prov:editorialNote>The editor&apos;s definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue</prov:editorialNote>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Activity -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Activity">
+        <obo:IAO_0000412>http://www.w3.org/ns/prov-o-20130430</obo:IAO_0000412>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov-o#"/>
+        <rdfs:label>Activity</rdfs:label>
+        <prov:category>starting-point</prov:category>
+        <prov:component>entities-activities</prov:component>
+        <prov:constraints rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-constraints-20130430/#prov-dm-constraints-fig</prov:constraints>
+        <prov:definition>An activity is something that occurs over a period of time and acts upon or with entities; it may include consuming, processing, transforming, modifying, relocating, using, or generating entities.</prov:definition>
+        <prov:dm rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-Activity</prov:dm>
+        <prov:n rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Activity</prov:n>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Entity -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Entity">
+        <obo:IAO_0000412>http://www.w3.org/ns/prov-o-20130430</obo:IAO_0000412>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov-o#"/>
+        <rdfs:label>Entity</rdfs:label>
+        <prov:category>starting-point</prov:category>
+        <prov:component>entities-activities</prov:component>
+        <prov:constraints rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-constraints-20130430/#prov-dm-constraints-fig</prov:constraints>
+        <prov:definition xml:lang="en">An entity is a physical, digital, conceptual, or other kind of thing with some fixed aspects; entities may be real or imaginary. </prov:definition>
+        <prov:dm rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-entity</prov:dm>
+        <prov:n rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Entity</prov:n>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/prov#Location -->
+
+
+    <owl:Class rdf:about="http://www.w3.org/ns/prov#Location">
+        <obo:IAO_0000412>http://www.w3.org/ns/prov-o-20130430</obo:IAO_0000412>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/prov-o#"/>
+        <rdfs:label>Location</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/prov#atLocation"/>
+        <prov:category>expanded</prov:category>
+        <prov:definition xml:lang="en">A location can be an identifiable geographic place (ISO 19112), but it can also be a non-geographic place such as a directory, row, or column. As such, there are numerous ways in which location can be expressed, such as by a coordinate, address, landmark, and so forth.</prov:definition>
+        <prov:dm rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-attribute-location</prov:dm>
+        <prov:n rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-attribute</prov:n>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#DataObject -->
+
+
+    <owl:Class rdf:about="https://www.w3id.org/DWprov#DataObject">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/hasPart"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#DatabaseTuple"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:comment>A data object is a set of tuples from one or multiple tables.</rdfs:comment>
+        <rdfs:label>data object</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#DatabaseLocation -->
+
+
+    <owl:Class rdf:about="https://www.w3id.org/DWprov#DatabaseLocation">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Location"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A reference to a location of data within a database</rdfs:comment>
+        <rdfs:label>location in database</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#DatabaseOperation -->
+
+
+    <owl:Class rdf:about="https://www.w3id.org/DWprov#DatabaseOperation">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:comment>This class comprises operations such as Join, Union, etc.</rdfs:comment>
+        <rdfs:label>Database operation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#DatabaseQuery -->
+
+
+    <owl:Class rdf:about="https://www.w3id.org/DWprov#DatabaseQuery">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/hasPart"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#DatabaseOperation"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/DWprov#hasHowDataProvenance"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#ProvenancePolynomial"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/DWprov#hasWhereDataProvenance"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#DatabaseLocation"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://www.w3id.org/DWprov#hasWhyDataProvenance"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#WitnessBase"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+        <rdfs:comment>A method to retrieve data from a database</rdfs:comment>
+        <rdfs:label>Database query</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#DatabaseTuple -->
+
+
+    <owl:Class rdf:about="https://www.w3id.org/DWprov#DatabaseTuple">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:comment>Within a database, a tuple is a set of attribute values. A set of tuples forms a non-empty database table. In a relational database, tuples are ordered by a schema.</rdfs:comment>
+        <rdfs:label>tuple</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#ProvenancePolynomial -->
+
+
+    <owl:Class rdf:about="https://www.w3id.org/DWprov#ProvenancePolynomial">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>Provenance polynomials (also known as semiring provenance),
+which describe how a result is constructed via relational operations
+such as joins, unions, or aggregation.</rdfs:comment>
+        <rdfs:label>provenance polynomial</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#WitnessBase -->
+
+
+    <owl:Class rdf:about="https://www.w3id.org/DWprov#WitnessBase">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>Witness bases identify minimal sets of input tuples that justify the existence of a result, answering why a result holds.</rdfs:comment>
+        <rdfs:label>witness bases</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://www.w3id.org/DWprov#_location -->
+
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/DWprov#_location">
+        <prov:value>ti_841</prov:value>
+        <rdfs:comment>this is an example for Where provenance</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#_query -->
+
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/DWprov#_query">
+        <hasProvenance rdf:resource="https://www.w3id.org/DWprov#_why"/>
+        <hasWhereDataProvenance rdf:resource="https://www.w3id.org/DWprov#_location"/>
+        <rdfs:comment>This is an example for the provenance representation of a database query</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.w3id.org/DWprov#_why -->
+
+
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/DWprov#_why">
+        <rdf:type rdf:resource="https://www.w3id.org/DWprov#WitnessBase"/>
+        <prov:value>{{ti_841},{ti_841},{ti_841}}</prov:value>
+        <rdfs:comment>This is an example for why provenance</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://www.w3id.org/DWprov#DatabaseLocation"/>
+            <rdf:Description rdf:about="https://www.w3id.org/DWprov#ProvenancePolynomial"/>
+            <rdf:Description rdf:about="https://www.w3id.org/DWprov#WitnessBase"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+

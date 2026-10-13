@@ -1,0 +1,350 @@
+<https://www.w3id.org/DWprov#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://www.w3id.org/DWprov#> <http://www.w3.org/2002/07/owl#versionIRI> <https://www.w3id.org/DWprov/0.1.0> .
+<https://www.w3id.org/DWprov#> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/ns/prov-o-20130430> .
+<https://www.w3id.org/DWprov#> <http://purl.org/dc/terms/abstract> "abstract"@en .
+<https://www.w3id.org/DWprov#> <http://purl.org/dc/terms/creator> "Frank Krüger" .
+<https://www.w3id.org/DWprov#> <http://purl.org/dc/terms/creator> "Max Schröder" .
+<https://www.w3id.org/DWprov#> <http://purl.org/dc/terms/creator> "Sascha Genehr" .
+<https://www.w3id.org/DWprov#> <http://purl.org/dc/terms/creator> "Tanja Auge" .
+<https://www.w3id.org/DWprov#> <http://purl.org/dc/terms/hasVersion> "0.1.0" .
+<https://www.w3id.org/DWprov#> <http://purl.org/dc/terms/license> "This work is distributed under a Creative Commons Attribution License: https://creativecommons.org/licenses/by/4.0/"@en .
+<https://www.w3id.org/DWprov#> <http://purl.org/dc/terms/title> "DWprov"@en .
+<https://www.w3id.org/DWprov#> <http://purl.org/vocab/vann/preferredNamespacePrefix> "DWprov" .
+<https://www.w3id.org/DWprov#> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/DWprov#"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.obolibrary.org/obo/IAO_0000111
+<http://purl.obolibrary.org/obo/IAO_0000111> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.obolibrary.org/obo/IAO_0000111> <http://www.w3.org/2000/01/rdf-schema#label> "editor preferred term"@en .
+# 
+# http://purl.obolibrary.org/obo/IAO_0000112
+<http://purl.obolibrary.org/obo/IAO_0000112> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.obolibrary.org/obo/IAO_0000112> <http://www.w3.org/2000/01/rdf-schema#label> "example of usage"@en .
+<http://purl.obolibrary.org/obo/IAO_0000112> <http://www.w3.org/2000/01/rdf-schema#label> "example of usage" .
+# 
+# http://purl.obolibrary.org/obo/IAO_0000115
+<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.w3.org/2000/01/rdf-schema#label> "definition"@en .
+<http://purl.obolibrary.org/obo/IAO_0000115> <http://www.w3.org/2000/01/rdf-schema#label> "definition" .
+# 
+# http://purl.obolibrary.org/obo/IAO_0000116
+<http://purl.obolibrary.org/obo/IAO_0000116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.obolibrary.org/obo/IAO_0000116> <http://www.w3.org/2000/01/rdf-schema#label> "editor note"@en .
+# 
+# http://purl.obolibrary.org/obo/IAO_0000118
+<http://purl.obolibrary.org/obo/IAO_0000118> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.obolibrary.org/obo/IAO_0000118> <http://www.w3.org/2000/01/rdf-schema#label> "alternative label"@en .
+# 
+# http://purl.obolibrary.org/obo/IAO_0000412
+<http://purl.obolibrary.org/obo/IAO_0000412> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://purl.obolibrary.org/obo/IAO_0000412> <http://www.w3.org/2000/01/rdf-schema#label> "imported from"@en .
+# 
+# http://purl.org/dc/terms/abstract
+<http://purl.org/dc/terms/abstract> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/hasVersion
+<http://purl.org/dc/terms/hasVersion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#category
+<http://www.w3.org/ns/prov#category> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#component
+<http://www.w3.org/ns/prov#component> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#constraints
+<http://www.w3.org/ns/prov#constraints> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#definition
+<http://www.w3.org/ns/prov#definition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#dm
+<http://www.w3.org/ns/prov#dm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#editorialNote
+<http://www.w3.org/ns/prov#editorialNote> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#inverse
+<http://www.w3.org/ns/prov#inverse> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#n
+<http://www.w3.org/ns/prov#n> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/ns/prov#sharesDefinitionWith
+<http://www.w3.org/ns/prov#sharesDefinitionWith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://schema.org/hasPart
+<http://schema.org/hasPart> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+# 
+# http://www.w3.org/ns/prov#atLocation
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.w3.org/ns/prov#atLocation> <http://purl.obolibrary.org/obo/IAO_0000412> "http://www.w3.org/ns/prov-o-20130430" .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "The Location of any resource."@en .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "This property has multiple RDFS domains to suit multiple OWL Profiles. See <a href=\"#owl-profile\">PROV-O OWL Profile</a>." .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/ns/prov-o#> .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/2000/01/rdf-schema#label> "atLocation" .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/ns/prov#category> "expanded" .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/ns/prov#editorialNote> "The naming of prov:atLocation parallels prov:atTime, and is not named prov:hadLocation to avoid conflicting with the convention that prov:had* properties are used on prov:Influence classes."@en .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/ns/prov#editorialNote> "This property is not functional because the many values could be at a variety of granularies (In this building, in this room, in that chair)."@en .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/ns/prov#inverse> "locationOf" .
+<http://www.w3.org/ns/prov#atLocation> <http://www.w3.org/ns/prov#sharesDefinitionWith> <http://www.w3.org/ns/prov#Location> .
+# 
+# https://www.w3id.org/DWprov#hasHowDataProvenance
+<https://www.w3id.org/DWprov#hasHowDataProvenance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/DWprov#hasHowDataProvenance> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://www.w3id.org/DWprov#hasProvenance> .
+<https://www.w3id.org/DWprov#hasHowDataProvenance> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/DWprov#ProvenancePolynomial> .
+<https://www.w3id.org/DWprov#hasHowDataProvenance> <http://www.w3.org/2000/01/rdf-schema#range> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/prov#value> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#hasHowDataProvenance> <http://www.w3.org/2000/01/rdf-schema#comment> "This property links a result of a database query with the how data provenance information.\nThe how provenance is expected to be a node of type :ProvenancePolynomial containing the provenance information in the form of a string linked by the prov:value data property." .
+<https://www.w3id.org/DWprov#hasHowDataProvenance> <http://www.w3.org/2000/01/rdf-schema#label> "hasHowDataProvenance" .
+# 
+# https://www.w3id.org/DWprov#hasProvenance
+<https://www.w3id.org/DWprov#hasProvenance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/DWprov#hasProvenance> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<https://www.w3id.org/DWprov#hasProvenance> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/DWprov#DatabaseQuery> .
+<https://www.w3id.org/DWprov#hasProvenance> <http://www.w3.org/2000/01/rdf-schema#label> "hasProvenance" .
+# 
+# https://www.w3id.org/DWprov#hasWhereDataProvenance
+<https://www.w3id.org/DWprov#hasWhereDataProvenance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/DWprov#hasWhereDataProvenance> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/ns/prov#atLocation> .
+<https://www.w3id.org/DWprov#hasWhereDataProvenance> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://www.w3id.org/DWprov#hasProvenance> .
+<https://www.w3id.org/DWprov#hasWhereDataProvenance> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/DWprov#DatabaseLocation> .
+<https://www.w3id.org/DWprov#hasWhereDataProvenance> <http://www.w3.org/2000/01/rdf-schema#range> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/prov#value> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#hasWhereDataProvenance> <http://www.w3.org/2000/01/rdf-schema#comment> "This property links a result of a database query with the where data provenance information.\nThe where provenance is expected to be a node of type :DatabaseLocation containing the provenance information in the form of a string linked by the prov:value data property." .
+<https://www.w3id.org/DWprov#hasWhereDataProvenance> <http://www.w3.org/2000/01/rdf-schema#label> "hasWhereDataProvenance" .
+# 
+# https://www.w3id.org/DWprov#hasWhyDataProvenance
+<https://www.w3id.org/DWprov#hasWhyDataProvenance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/DWprov#hasWhyDataProvenance> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://www.w3id.org/DWprov#hasProvenance> .
+<https://www.w3id.org/DWprov#hasWhyDataProvenance> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/DWprov#WitnessBase> .
+<https://www.w3id.org/DWprov#hasWhyDataProvenance> <http://www.w3.org/2000/01/rdf-schema#range> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/prov#value> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#hasWhyDataProvenance> <http://www.w3.org/2000/01/rdf-schema#comment> "This property links a result of a database query with the why data provenance information.\nThe why provenance is expected to be a node of type :WitnessBase containing the provenance information in the form of a string linked by the prov:value data property." .
+<https://www.w3id.org/DWprov#hasWhyDataProvenance> <http://www.w3.org/2000/01/rdf-schema#label> "hasWhyDataProvenance" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/ns/prov#value
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.w3.org/ns/prov#value> <http://purl.obolibrary.org/obo/IAO_0000412> "http://www.w3.org/ns/prov-o-20130430" .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/ns/prov-o#> .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/2000/01/rdf-schema#label> "value" .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/ns/prov#category> "expanded" .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/ns/prov#component> "entities-activities" .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/ns/prov#definition> "Provides a value that is a direct representation of an entity."@en .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/ns/prov#dm> "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-attribute-value"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/ns/prov#editorialNote> "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values')."@en .
+<http://www.w3.org/ns/prov#value> <http://www.w3.org/ns/prov#editorialNote> "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/ns/prov#Activity
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/ns/prov#Activity> <http://purl.obolibrary.org/obo/IAO_0000412> "http://www.w3.org/ns/prov-o-20130430" .
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/ns/prov-o#> .
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/2000/01/rdf-schema#label> "Activity" .
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/ns/prov#category> "starting-point" .
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/ns/prov#component> "entities-activities" .
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/ns/prov#constraints> "http://www.w3.org/TR/2013/REC-prov-constraints-20130430/#prov-dm-constraints-fig"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/ns/prov#definition> "An activity is something that occurs over a period of time and acts upon or with entities; it may include consuming, processing, transforming, modifying, relocating, using, or generating entities." .
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/ns/prov#dm> "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-Activity"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://www.w3.org/ns/prov#Activity> <http://www.w3.org/ns/prov#n> "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Activity"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+# 
+# http://www.w3.org/ns/prov#Entity
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/ns/prov#Entity> <http://purl.obolibrary.org/obo/IAO_0000412> "http://www.w3.org/ns/prov-o-20130430" .
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/ns/prov-o#> .
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/2000/01/rdf-schema#label> "Entity" .
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/ns/prov#category> "starting-point" .
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/ns/prov#component> "entities-activities" .
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/ns/prov#constraints> "http://www.w3.org/TR/2013/REC-prov-constraints-20130430/#prov-dm-constraints-fig"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/ns/prov#definition> "An entity is a physical, digital, conceptual, or other kind of thing with some fixed aspects; entities may be real or imaginary. "@en .
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/ns/prov#dm> "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-entity"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://www.w3.org/ns/prov#Entity> <http://www.w3.org/ns/prov#n> "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-Entity"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+# 
+# http://www.w3.org/ns/prov#Location
+<http://www.w3.org/ns/prov#Location> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.w3.org/ns/prov#Location> <http://purl.obolibrary.org/obo/IAO_0000412> "http://www.w3.org/ns/prov-o-20130430" .
+<http://www.w3.org/ns/prov#Location> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://www.w3.org/ns/prov-o#> .
+<http://www.w3.org/ns/prov#Location> <http://www.w3.org/2000/01/rdf-schema#label> "Location" .
+<http://www.w3.org/ns/prov#Location> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.w3.org/ns/prov#atLocation> .
+<http://www.w3.org/ns/prov#Location> <http://www.w3.org/ns/prov#category> "expanded" .
+<http://www.w3.org/ns/prov#Location> <http://www.w3.org/ns/prov#definition> "A location can be an identifiable geographic place (ISO 19112), but it can also be a non-geographic place such as a directory, row, or column. As such, there are numerous ways in which location can be expressed, such as by a coordinate, address, landmark, and so forth."@en .
+<http://www.w3.org/ns/prov#Location> <http://www.w3.org/ns/prov#dm> "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-attribute-location"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<http://www.w3.org/ns/prov#Location> <http://www.w3.org/ns/prov#n> "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-attribute"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+# 
+# https://www.w3id.org/DWprov#DataObject
+<https://www.w3id.org/DWprov#DataObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/DWprov#DataObject> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://www.w3id.org/DWprov#DatabaseTuple> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://schema.org/hasPart> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#DataObject> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://www.w3id.org/DWprov#DataObject> <http://www.w3.org/2000/01/rdf-schema#comment> "A data object is a set of tuples from one or multiple tables." .
+<https://www.w3id.org/DWprov#DataObject> <http://www.w3.org/2000/01/rdf-schema#label> "data object" .
+# 
+# https://www.w3id.org/DWprov#DatabaseLocation
+<https://www.w3id.org/DWprov#DatabaseLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/DWprov#DatabaseLocation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Location> .
+<https://www.w3id.org/DWprov#DatabaseLocation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/prov#value> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#DatabaseLocation> <http://www.w3.org/2000/01/rdf-schema#comment> "A reference to a location of data within a database" .
+<https://www.w3id.org/DWprov#DatabaseLocation> <http://www.w3.org/2000/01/rdf-schema#label> "location in database" .
+# 
+# https://www.w3id.org/DWprov#DatabaseOperation
+<https://www.w3id.org/DWprov#DatabaseOperation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/DWprov#DatabaseOperation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Activity> .
+<https://www.w3id.org/DWprov#DatabaseOperation> <http://www.w3.org/2000/01/rdf-schema#comment> "This class comprises operations such as Join, Union, etc." .
+<https://www.w3id.org/DWprov#DatabaseOperation> <http://www.w3.org/2000/01/rdf-schema#label> "Database operation" .
+# 
+# https://www.w3id.org/DWprov#DatabaseQuery
+<https://www.w3id.org/DWprov#DatabaseQuery> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/DWprov#DatabaseQuery> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://www.w3id.org/DWprov#DatabaseOperation> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <http://schema.org/hasPart> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#DatabaseQuery> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid7 .
+_:genid7 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://www.w3id.org/DWprov#ProvenancePolynomial> .
+_:genid7 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/DWprov#hasHowDataProvenance> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#DatabaseQuery> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid8 .
+_:genid8 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://www.w3id.org/DWprov#DatabaseLocation> .
+_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/DWprov#hasWhereDataProvenance> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#DatabaseQuery> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid9 .
+_:genid9 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://www.w3id.org/DWprov#WitnessBase> .
+_:genid9 <http://www.w3.org/2002/07/owl#onProperty> <https://www.w3id.org/DWprov#hasWhyDataProvenance> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#DatabaseQuery> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Activity> .
+<https://www.w3id.org/DWprov#DatabaseQuery> <http://www.w3.org/2000/01/rdf-schema#comment> "A method to retrieve data from a database" .
+<https://www.w3id.org/DWprov#DatabaseQuery> <http://www.w3.org/2000/01/rdf-schema#label> "Database query" .
+# 
+# https://www.w3id.org/DWprov#DatabaseTuple
+<https://www.w3id.org/DWprov#DatabaseTuple> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/DWprov#DatabaseTuple> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://www.w3id.org/DWprov#DatabaseTuple> <http://www.w3.org/2000/01/rdf-schema#comment> "Within a database, a tuple is a set of attribute values. A set of tuples forms a non-empty database table. In a relational database, tuples are ordered by a schema." .
+<https://www.w3id.org/DWprov#DatabaseTuple> <http://www.w3.org/2000/01/rdf-schema#label> "tuple" .
+# 
+# https://www.w3id.org/DWprov#ProvenancePolynomial
+<https://www.w3id.org/DWprov#ProvenancePolynomial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/DWprov#ProvenancePolynomial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://www.w3id.org/DWprov#ProvenancePolynomial> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid10 .
+_:genid10 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid10 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/prov#value> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#ProvenancePolynomial> <http://www.w3.org/2000/01/rdf-schema#comment> "Provenance polynomials (also known as semiring provenance),\nwhich describe how a result is constructed via relational operations\nsuch as joins, unions, or aggregation." .
+<https://www.w3id.org/DWprov#ProvenancePolynomial> <http://www.w3.org/2000/01/rdf-schema#label> "provenance polynomial" .
+# 
+# https://www.w3id.org/DWprov#WitnessBase
+<https://www.w3id.org/DWprov#WitnessBase> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/DWprov#WitnessBase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.w3.org/ns/prov#Entity> .
+<https://www.w3id.org/DWprov#WitnessBase> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid11 .
+_:genid11 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.w3.org/2001/XMLSchema#string> .
+_:genid11 <http://www.w3.org/2002/07/owl#onProperty> <http://www.w3.org/ns/prov#value> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<https://www.w3id.org/DWprov#WitnessBase> <http://www.w3.org/2000/01/rdf-schema#comment> "Witness bases identify minimal sets of input tuples that justify the existence of a result, answering why a result holds." .
+<https://www.w3id.org/DWprov#WitnessBase> <http://www.w3.org/2000/01/rdf-schema#label> "witness bases" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# https://www.w3id.org/DWprov#_location
+<https://www.w3id.org/DWprov#_location> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/DWprov#_location> <http://www.w3.org/ns/prov#value> "ti_841" .
+<https://www.w3id.org/DWprov#_location> <http://www.w3.org/2000/01/rdf-schema#comment> "this is an example for Where provenance" .
+# 
+# https://www.w3id.org/DWprov#_query
+<https://www.w3id.org/DWprov#_query> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/DWprov#_query> <https://www.w3id.org/DWprov#hasProvenance> <https://www.w3id.org/DWprov#_why> .
+<https://www.w3id.org/DWprov#_query> <https://www.w3id.org/DWprov#hasWhereDataProvenance> <https://www.w3id.org/DWprov#_location> .
+<https://www.w3id.org/DWprov#_query> <http://www.w3.org/2000/01/rdf-schema#comment> "This is an example for the provenance representation of a database query" .
+# 
+# https://www.w3id.org/DWprov#_why
+<https://www.w3id.org/DWprov#_why> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/DWprov#_why> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/DWprov#WitnessBase> .
+<https://www.w3id.org/DWprov#_why> <http://www.w3.org/ns/prov#value> "{{ti_841},{ti_841},{ti_841}}" .
+<https://www.w3id.org/DWprov#_why> <http://www.w3.org/2000/01/rdf-schema#comment> "This is an example for why provenance" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid12 <http://www.w3.org/2002/07/owl#members> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/DWprov#WitnessBase> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/DWprov#ProvenancePolynomial> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/DWprov#DatabaseLocation> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
