@@ -7,20 +7,26 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <http://schema.org/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix widoco: <https://w3id.org/widoco/> .
 @base <https://www.w3id.org/DWprov#> .
 
 <https://www.w3id.org/DWprov#> rdf:type owl:Ontology ;
-                                owl:versionIRI <https://www.w3id.org/DWprov/0.1.0> ;
-                                owl:imports <http://www.w3.org/ns/prov-o-20130430> ;
+                               owl:versionIRI <https://www.w3id.org/DWprov/0.1.0> ;
+                               owl:imports <http://www.w3.org/ns/prov-o-20130430> ;
                                dcterms:creator "Sascha Genehr" ,
+                                               "Max Schröder" ,
                                                "Tanja Auge" ,
-                                               "Frank Krüger" ,
-                                               "Max Schröder" ;
+                                               "Frank Krüger" ;
                                dcterms:hasVersion "0.1.0" ;
                                dcterms:license "This work is distributed under a Creative Commons Attribution License: https://creativecommons.org/licenses/by/4.0/"@en ;
-                               dcterms:title "DWprov"@en ;
-                               rdfs:comment "description"@en .
-
+                               dcterms:title "DWprov"@en ; 
+                               vann:preferredNamespacePrefix "DWprov" ;
+                               vann:preferredNamespaceUri "https://w3id.org/DWprov#"^^xsd:anyURI ;
+                               dcterms:abstract "abstract"@en ;
+#                               widoco:introduction "introduction"@en ;
+#                               dcterms:description "description"@en ;
+                               .
 
 #################################################################
 #    Annotation properties
@@ -58,6 +64,21 @@
                                              rdfs:label "imported from"@en .
 
 
+###  http://purl.org/dc/terms/creator
+dcterms:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/hasVersion
+dcterms:hasVersion rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+dcterms:license rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+dcterms:title rdf:type owl:AnnotationProperty .
+
 
 ###  http://www.w3.org/ns/prov#category
 prov:category rdf:type owl:AnnotationProperty .
@@ -93,13 +114,6 @@ prov:n rdf:type owl:AnnotationProperty .
 
 ###  http://www.w3.org/ns/prov#sharesDefinitionWith
 prov:sharesDefinitionWith rdf:type owl:AnnotationProperty .
-
-###  http://purl.org/dc/terms/creator
-dcterms:creator rdf:type owl:AnnotationProperty .
-
-
-###  http://purl.org/dc/terms/hasVersion
-dcterms:hasVersion rdf:type owl:AnnotationProperty .
 
 
 #################################################################
@@ -239,6 +253,7 @@ prov:Location rdf:type owl:Class ;
                                   owl:someValuesFrom :DatabaseTuple
                                 ] ;
             rdfs:subClassOf prov:Entity ;
+            rdfs:comment "A data object is a set of tuples from one or multiple tables." ;
             rdfs:label "data object" .
 
 
@@ -286,6 +301,7 @@ prov:Location rdf:type owl:Class ;
 ###  https://www.w3id.org/DWprov#DatabaseTuple
 :DatabaseTuple rdf:type owl:Class ;
                rdfs:subClassOf prov:Entity ;
+               rdfs:comment "Within a database, a tuple is a set of attribute values. A set of tuples forms a non-empty database table. In a relational database, tuples are ordered by a schema." ;
                rdfs:label "tuple" .
 
 
@@ -319,19 +335,22 @@ such as joins, unions, or aggregation.""" ;
 
 ###  https://www.w3id.org/DWprov#_location
 :_location rdf:type owl:NamedIndividual ;
+           rdfs:comment "this is an example for Where provenance" ;
            prov:value "ti_841" .
 
 
 ###  https://www.w3id.org/DWprov#_query
 :_query rdf:type owl:NamedIndividual ;
         :hasProvenance :_why ;
-        :hasWhereDataProvenance :_location .
+        :hasWhereDataProvenance :_location ;
+        rdfs:comment "This is an example for the provenance representation of a database query".
 
 
 ###  https://www.w3id.org/DWprov#_why
 :_why rdf:type owl:NamedIndividual ,
                :WitnessBase ;
-      prov:value "{{ti_841},{ti_841},{ti_841}}" .
+      prov:value "{{ti_841},{ti_841},{ti_841}}" ;
+      rdfs:comment "This is an example for why provenance" .
 
 
 #################################################################
