@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: DWprov
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Sascha
+    family-names: Genehr
+    affiliation: >-
+      Data Science and Machine Learning Group, Wismar
+      University of Applied Sciences, Wismar
+    orcid: 'https://orcid.org/0000-0002-1702-6878'
+  - given-names: Max
+    family-names: Schröder
+    affiliation: 'University Library, University of Rostock, Rostock'
+    orcid: 'https://orcid.org/0000-0003-1522-494X'
+  - given-names: Tanja
+    family-names: Auge
+    affiliation: >-
+      Faculty for Informatics and Data Science, University
+      of Regensburg, Regensburg
+    orcid: 'https://orcid.org/0009-0006-2150-9713'
+  - given-names: Frank
+    family-names: Krüger
+    affiliation: >-
+      Data Science and Machine Learning Group, Wismar
+      University of Applied Sciences, Wismar
+    orcid: 'https://orcid.org/0000-0002-7925-3363'
+repository-code: 'https://github.com/sgenehr/DWprov'
+abstract: >-
+  This repository contains the the ontology file and 
+  documentation of the DWprov ontology, which is a 
+  supplement to an infrastructure-based framework for 
+  data and workflow provenance tracking.
+license: MIT
+version: 1.0.0
