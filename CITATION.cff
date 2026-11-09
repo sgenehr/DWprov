@@ -34,4 +34,4 @@ abstract: >-
   supplement to an infrastructure-based framework for 
   data and workflow provenance tracking.
 license: MIT
-version: 1.0.0
+version: 0.1.0
