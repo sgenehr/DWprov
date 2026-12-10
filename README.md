@@ -1,6 +1,6 @@
 # DWprov
 
-This repository contains the the ontology file and documentation of the DWprov ontology, which is a supplement to an infrastructure-based framework for data and workflow provenance tracking.
+This repository contains the ontology file and documentation of the DWprov ontology, which is a supplement to an infrastructure-based framework for data and workflow provenance tracking.
 
 The ontology is based on PROV and provides a vocabulary for the coverage of data provenance questions used in the data provenance extraction from SQL queries in https://github.com/TanjaAuge/Analysis2LOD and is part of https://github.com/m6121/Infrastructure-based-Provenance-Tracking
 
