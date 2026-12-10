@@ -4,15 +4,15 @@ This section provides details for each class and property defined by DWprov.
  <h3 id="classes-headline" class="list">Classes</h3>
  <ul class="hlist">
   <li><a href="#http://www.w3.org/ns/prov#Activity" title="http://www.w3.org/ns/prov#Activity">Activity</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#DataObject" title="https://www.w3id.org/DWprov#DataObject">data object</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#DatabaseOperation" title="https://www.w3id.org/DWprov#DatabaseOperation">Database operation</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#DatabaseQuery" title="https://www.w3id.org/DWprov#DatabaseQuery">Database query</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#DataObject" title="https://www.w3id.org/dwprov#DataObject">data object</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#DatabaseOperation" title="https://www.w3id.org/dwprov#DatabaseOperation">Database operation</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#DatabaseQuery" title="https://www.w3id.org/dwprov#DatabaseQuery">Database query</a></li>
   <li><a href="#http://www.w3.org/ns/prov#Entity" title="http://www.w3.org/ns/prov#Entity">Entity</a></li>
   <li><a href="#http://www.w3.org/ns/prov#Location" title="http://www.w3.org/ns/prov#Location">Location</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#DatabaseLocation" title="https://www.w3id.org/DWprov#DatabaseLocation">location in database</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#ProvenancePolynomial" title="https://www.w3id.org/DWprov#ProvenancePolynomial">provenance polynomial</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#DatabaseTuple" title="https://www.w3id.org/DWprov#DatabaseTuple">tuple</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#WitnessBase" title="https://www.w3id.org/DWprov#WitnessBase">witness bases</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#DatabaseLocation" title="https://www.w3id.org/dwprov#DatabaseLocation">location in database</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#ProvenancePolynomial" title="https://www.w3id.org/dwprov#ProvenancePolynomial">provenance polynomial</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#DatabaseTuple" title="https://www.w3id.org/dwprov#DatabaseTuple">tuple</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#WitnessBase" title="https://www.w3id.org/dwprov#WitnessBase">witness bases</a></li>
  </ul>
  <div class="entity" id="http://www.w3.org/ns/prov#Activity">
   <h3>Activity<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
@@ -33,13 +33,13 @@ This section provides details for each class and property defined by DWprov.
     has sub-classes
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#DatabaseOperation" title="https://www.w3id.org/DWprov#DatabaseOperation">Database operation</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/DWprov#DatabaseQuery" title="https://www.w3id.org/DWprov#DatabaseQuery">Database query</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#DatabaseOperation" title="https://www.w3id.org/dwprov#DatabaseOperation">Database operation</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/dwprov#DatabaseQuery" title="https://www.w3id.org/dwprov#DatabaseQuery">Database query</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#DataObject">
+ <div class="entity" id="https://www.w3id.org/dwprov#DataObject">
   <h3>data object<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#DataObject</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#DataObject</p>
   <div class="comment">
    <span class="markdown">A data object is a set of tuples from one or multiple tables.</span>
   </div>
@@ -48,7 +48,7 @@ This section provides details for each class and property defined by DWprov.
     is equivalent to
    </dt>
    <dd>
-    <a href="http://schema.org/hasPart" target="_blank" title="http://schema.org/hasPart">has Part</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/DWprov#DatabaseTuple" title="https://www.w3id.org/DWprov#DatabaseTuple">tuple</a> <sup class="type-c" title="class">c</sup>
+    <a href="http://schema.org/hasPart" target="_blank" title="http://schema.org/hasPart">has Part</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/dwprov#DatabaseTuple" title="https://www.w3id.org/dwprov#DatabaseTuple">tuple</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has super-classes
@@ -58,9 +58,9 @@ This section provides details for each class and property defined by DWprov.
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#DatabaseOperation">
+ <div class="entity" id="https://www.w3id.org/dwprov#DatabaseOperation">
   <h3>Database operation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#DatabaseOperation</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#DatabaseOperation</p>
   <div class="comment">
    <span class="markdown">This class comprises operations such as Join, Union, etc.</span>
   </div>
@@ -73,9 +73,9 @@ This section provides details for each class and property defined by DWprov.
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#DatabaseQuery">
+ <div class="entity" id="https://www.w3id.org/dwprov#DatabaseQuery">
   <h3>Database query<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#DatabaseQuery</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#DatabaseQuery</p>
   <div class="comment">
    <span class="markdown">A method to retrieve data from a database</span>
   </div>
@@ -84,16 +84,16 @@ This section provides details for each class and property defined by DWprov.
     is equivalent to
    </dt>
    <dd>
-    <a href="http://schema.org/hasPart" target="_blank" title="http://schema.org/hasPart">has Part</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/DWprov#DatabaseOperation" title="https://www.w3id.org/DWprov#DatabaseOperation">Database operation</a> <sup class="type-c" title="class">c</sup>
+    <a href="http://schema.org/hasPart" target="_blank" title="http://schema.org/hasPart">has Part</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/dwprov#DatabaseOperation" title="https://www.w3id.org/dwprov#DatabaseOperation">Database operation</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasHowDataProvenance" title="https://www.w3id.org/DWprov#hasHowDataProvenance">hasHowDataProvenance</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/DWprov#ProvenancePolynomial" title="https://www.w3id.org/DWprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#hasHowDataProvenance" title="https://www.w3id.org/dwprov#hasHowDataProvenance">hasHowDataProvenance</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/dwprov#ProvenancePolynomial" title="https://www.w3id.org/dwprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasWhereDataProvenance" title="https://www.w3id.org/DWprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/DWprov#DatabaseLocation" title="https://www.w3id.org/DWprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#hasWhereDataProvenance" title="https://www.w3id.org/dwprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/dwprov#DatabaseLocation" title="https://www.w3id.org/dwprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasWhyDataProvenance" title="https://www.w3id.org/DWprov#hasWhyDataProvenance">hasWhyDataProvenance</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/DWprov#WitnessBase" title="https://www.w3id.org/DWprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#hasWhyDataProvenance" title="https://www.w3id.org/dwprov#hasWhyDataProvenance">hasWhyDataProvenance</a> <sup class="type-op" title="object property">op</sup> <span class="logic">some</span> <a href="#https://www.w3id.org/dwprov#WitnessBase" title="https://www.w3id.org/dwprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has super-classes
@@ -105,7 +105,7 @@ This section provides details for each class and property defined by DWprov.
     is in domain of
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasProvenance" title="https://www.w3id.org/DWprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#https://www.w3id.org/dwprov#hasProvenance" title="https://www.w3id.org/dwprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -128,7 +128,7 @@ This section provides details for each class and property defined by DWprov.
     has sub-classes
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#DataObject" title="https://www.w3id.org/DWprov#DataObject">data object</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/DWprov#ProvenancePolynomial" title="https://www.w3id.org/DWprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/DWprov#DatabaseTuple" title="https://www.w3id.org/DWprov#DatabaseTuple">tuple</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/DWprov#WitnessBase" title="https://www.w3id.org/DWprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#DataObject" title="https://www.w3id.org/dwprov#DataObject">data object</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/dwprov#ProvenancePolynomial" title="https://www.w3id.org/dwprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/dwprov#DatabaseTuple" title="https://www.w3id.org/dwprov#DatabaseTuple">tuple</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/dwprov#WitnessBase" title="https://www.w3id.org/dwprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -151,13 +151,13 @@ This section provides details for each class and property defined by DWprov.
     has sub-classes
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#DatabaseLocation" title="https://www.w3id.org/DWprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#DatabaseLocation" title="https://www.w3id.org/dwprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#DatabaseLocation">
+ <div class="entity" id="https://www.w3id.org/dwprov#DatabaseLocation">
   <h3>location in database<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#DatabaseLocation</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#DatabaseLocation</p>
   <div class="comment">
    <span class="markdown">A reference to a location of data within a database</span>
   </div>
@@ -172,19 +172,19 @@ This section provides details for each class and property defined by DWprov.
     is in range of
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasWhereDataProvenance" title="https://www.w3id.org/DWprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#https://www.w3id.org/dwprov#hasWhereDataProvenance" title="https://www.w3id.org/dwprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is disjoint with
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#ProvenancePolynomial" title="https://www.w3id.org/DWprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/DWprov#WitnessBase" title="https://www.w3id.org/DWprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#ProvenancePolynomial" title="https://www.w3id.org/dwprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/dwprov#WitnessBase" title="https://www.w3id.org/dwprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#ProvenancePolynomial">
+ <div class="entity" id="https://www.w3id.org/dwprov#ProvenancePolynomial">
   <h3>provenance polynomial<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#ProvenancePolynomial</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#ProvenancePolynomial</p>
   <div class="comment">
    <span class="markdown">Provenance polynomials (also known as semiring provenance), which describe how a result is constructed via relational operations such as joins, unions, or aggregation.</span>
   </div>
@@ -199,19 +199,19 @@ This section provides details for each class and property defined by DWprov.
     is in range of
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasHowDataProvenance" title="https://www.w3id.org/DWprov#hasHowDataProvenance">hasHowDataProvenance</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#https://www.w3id.org/dwprov#hasHowDataProvenance" title="https://www.w3id.org/dwprov#hasHowDataProvenance">hasHowDataProvenance</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is disjoint with
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#DatabaseLocation" title="https://www.w3id.org/DWprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/DWprov#WitnessBase" title="https://www.w3id.org/DWprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#DatabaseLocation" title="https://www.w3id.org/dwprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/dwprov#WitnessBase" title="https://www.w3id.org/dwprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#DatabaseTuple">
+ <div class="entity" id="https://www.w3id.org/dwprov#DatabaseTuple">
   <h3>tuple<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#DatabaseTuple</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#DatabaseTuple</p>
   <div class="comment">
    <span class="markdown">Within a database, a tuple is a set of attribute values. A set of tuples forms a non-empty database table. In a relational database, tuples are ordered by a schema.</span>
   </div>
@@ -224,9 +224,9 @@ This section provides details for each class and property defined by DWprov.
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#WitnessBase">
+ <div class="entity" id="https://www.w3id.org/dwprov#WitnessBase">
   <h3>witness bases<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#WitnessBase</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#WitnessBase</p>
   <div class="comment">
    <span class="markdown">Witness bases identify minimal sets of input tuples that justify the existence of a result, answering why a result holds.</span>
   </div>
@@ -241,19 +241,19 @@ This section provides details for each class and property defined by DWprov.
     is in range of
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasWhyDataProvenance" title="https://www.w3id.org/DWprov#hasWhyDataProvenance">hasWhyDataProvenance</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#https://www.w3id.org/dwprov#hasWhyDataProvenance" title="https://www.w3id.org/dwprov#hasWhyDataProvenance">hasWhyDataProvenance</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     has members
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#_why" title="https://www.w3id.org/DWprov#_why">why</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#https://www.w3id.org/dwprov#_why" title="https://www.w3id.org/dwprov#_why">why</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
    <dt>
     is disjoint with
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#DatabaseLocation" title="https://www.w3id.org/DWprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/DWprov#ProvenancePolynomial" title="https://www.w3id.org/DWprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#DatabaseLocation" title="https://www.w3id.org/dwprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>, <a href="#https://www.w3id.org/dwprov#ProvenancePolynomial" title="https://www.w3id.org/dwprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>
    </dd>
   </dl>
  </div>
@@ -261,10 +261,10 @@ This section provides details for each class and property defined by DWprov.
  <h3 id="properties" class="list">Object Properties</h3>
  <ul class="hlist">
   <li><a href="#http://www.w3.org/ns/prov#atLocation" title="http://www.w3.org/ns/prov#atLocation">atLocation</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#hasHowDataProvenance" title="https://www.w3id.org/DWprov#hasHowDataProvenance">hasHowDataProvenance</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#hasProvenance" title="https://www.w3id.org/DWprov#hasProvenance">hasProvenance</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#hasWhereDataProvenance" title="https://www.w3id.org/DWprov#hasWhereDataProvenance">hasWhereDataProvenance</a></li>
-  <li><a href="#https://www.w3id.org/DWprov#hasWhyDataProvenance" title="https://www.w3id.org/DWprov#hasWhyDataProvenance">hasWhyDataProvenance</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#hasHowDataProvenance" title="https://www.w3id.org/dwprov#hasHowDataProvenance">hasHowDataProvenance</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#hasProvenance" title="https://www.w3id.org/dwprov#hasProvenance">hasProvenance</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#hasWhereDataProvenance" title="https://www.w3id.org/dwprov#hasWhereDataProvenance">hasWhereDataProvenance</a></li>
+  <li><a href="#https://www.w3id.org/dwprov#hasWhyDataProvenance" title="https://www.w3id.org/dwprov#hasWhyDataProvenance">hasWhyDataProvenance</a></li>
  </ul>
  <div class="entity" id="http://www.w3.org/ns/prov#atLocation">
   <h3>atLocation<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
@@ -292,14 +292,14 @@ This section provides details for each class and property defined by DWprov.
      has sub-properties
     </dt>
     <dd>
-     <a href="#https://www.w3id.org/DWprov#hasWhereDataProvenance" title="https://www.w3id.org/DWprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup>
+     <a href="#https://www.w3id.org/dwprov#hasWhereDataProvenance" title="https://www.w3id.org/dwprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#hasHowDataProvenance">
+ <div class="entity" id="https://www.w3id.org/dwprov#hasHowDataProvenance">
   <h3>hasHowDataProvenance<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#hasHowDataProvenance</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#hasHowDataProvenance</p>
   <div class="comment">
    <span class="markdown">This property links a result of a database query with the how data provenance information. The how provenance is expected to be a node of type :ProvenancePolynomial containing the provenance information in the form of a string linked by the prov:value data property.</span>
   </div>
@@ -309,13 +309,13 @@ This section provides details for each class and property defined by DWprov.
      has super-properties
     </dt>
     <dd>
-     <a href="#https://www.w3id.org/DWprov#hasProvenance" title="https://www.w3id.org/DWprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup>
+     <a href="#https://www.w3id.org/dwprov#hasProvenance" title="https://www.w3id.org/dwprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#https://www.w3id.org/DWprov#ProvenancePolynomial" title="https://www.w3id.org/DWprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>
+     <a href="#https://www.w3id.org/dwprov#ProvenancePolynomial" title="https://www.w3id.org/dwprov#ProvenancePolynomial">provenance polynomial</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dd>
      <a href="#http://www.w3.org/ns/prov#value" title="http://www.w3.org/ns/prov#value">value</a> <sup class="type-dp" title="data property">dp</sup> <span class="logic">only</span> <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
@@ -323,9 +323,9 @@ This section provides details for each class and property defined by DWprov.
    </dl>
   </div>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#hasProvenance">
+ <div class="entity" id="https://www.w3id.org/dwprov#hasProvenance">
   <h3>hasProvenance<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#hasProvenance</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#hasProvenance</p>
   <div class="description">
    <dl>
     <dt>
@@ -338,20 +338,20 @@ This section provides details for each class and property defined by DWprov.
      has sub-properties
     </dt>
     <dd>
-     <a href="#https://www.w3id.org/DWprov#hasHowDataProvenance" title="https://www.w3id.org/DWprov#hasHowDataProvenance">hasHowDataProvenance</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://www.w3id.org/DWprov#hasWhereDataProvenance" title="https://www.w3id.org/DWprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://www.w3id.org/DWprov#hasWhyDataProvenance" title="https://www.w3id.org/DWprov#hasWhyDataProvenance">hasWhyDataProvenance</a> <sup class="type-op" title="object property">op</sup>
+     <a href="#https://www.w3id.org/dwprov#hasHowDataProvenance" title="https://www.w3id.org/dwprov#hasHowDataProvenance">hasHowDataProvenance</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://www.w3id.org/dwprov#hasWhereDataProvenance" title="https://www.w3id.org/dwprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://www.w3id.org/dwprov#hasWhyDataProvenance" title="https://www.w3id.org/dwprov#hasWhyDataProvenance">hasWhyDataProvenance</a> <sup class="type-op" title="object property">op</sup>
     </dd>
     <dt>
      has domain
     </dt>
     <dd>
-     <a href="#https://www.w3id.org/DWprov#DatabaseQuery" title="https://www.w3id.org/DWprov#DatabaseQuery">Database query</a> <sup class="type-c" title="class">c</sup>
+     <a href="#https://www.w3id.org/dwprov#DatabaseQuery" title="https://www.w3id.org/dwprov#DatabaseQuery">Database query</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#hasWhereDataProvenance">
+ <div class="entity" id="https://www.w3id.org/dwprov#hasWhereDataProvenance">
   <h3>hasWhereDataProvenance<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#hasWhereDataProvenance</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#hasWhereDataProvenance</p>
   <div class="comment">
    <span class="markdown">This property links a result of a database query with the where data provenance information. The where provenance is expected to be a node of type :DatabaseLocation containing the provenance information in the form of a string linked by the prov:value data property.</span>
   </div>
@@ -361,13 +361,13 @@ This section provides details for each class and property defined by DWprov.
      has super-properties
     </dt>
     <dd>
-     <a href="#http://www.w3.org/ns/prov#atLocation" title="http://www.w3.org/ns/prov#atLocation">atLocation</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://www.w3id.org/DWprov#hasProvenance" title="https://www.w3id.org/DWprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup>
+     <a href="#http://www.w3.org/ns/prov#atLocation" title="http://www.w3.org/ns/prov#atLocation">atLocation</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://www.w3id.org/dwprov#hasProvenance" title="https://www.w3id.org/dwprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#https://www.w3id.org/DWprov#DatabaseLocation" title="https://www.w3id.org/DWprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>
+     <a href="#https://www.w3id.org/dwprov#DatabaseLocation" title="https://www.w3id.org/dwprov#DatabaseLocation">location in database</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dd>
      <a href="#http://www.w3.org/ns/prov#value" title="http://www.w3.org/ns/prov#value">value</a> <sup class="type-dp" title="data property">dp</sup> <span class="logic">only</span> <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
@@ -375,9 +375,9 @@ This section provides details for each class and property defined by DWprov.
    </dl>
   </div>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#hasWhyDataProvenance">
+ <div class="entity" id="https://www.w3id.org/dwprov#hasWhyDataProvenance">
   <h3>hasWhyDataProvenance<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#hasWhyDataProvenance</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#hasWhyDataProvenance</p>
   <div class="comment">
    <span class="markdown">This property links a result of a database query with the why data provenance information. The why provenance is expected to be a node of type :WitnessBase containing the provenance information in the form of a string linked by the prov:value data property.</span>
   </div>
@@ -387,13 +387,13 @@ This section provides details for each class and property defined by DWprov.
      has super-properties
     </dt>
     <dd>
-     <a href="#https://www.w3id.org/DWprov#hasProvenance" title="https://www.w3id.org/DWprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup>
+     <a href="#https://www.w3id.org/dwprov#hasProvenance" title="https://www.w3id.org/dwprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#https://www.w3id.org/DWprov#WitnessBase" title="https://www.w3id.org/DWprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
+     <a href="#https://www.w3id.org/dwprov#WitnessBase" title="https://www.w3id.org/dwprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dd>
      <a href="#http://www.w3.org/ns/prov#value" title="http://www.w3.org/ns/prov#value">value</a> <sup class="type-dp" title="data property">dp</sup> <span class="logic">only</span> <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
@@ -434,13 +434,13 @@ This section provides details for each class and property defined by DWprov.
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
  <h3 id="namedindividuals" class="list">Named Individuals</h3>
  <ul class="hlist">
-  <li><a href="#https://www.w3id.org/DWprov#_location" title="https://www.w3id.org/DWprov#_location"> <span>location</span> </a></li>
-  <li><a href="#https://www.w3id.org/DWprov#_query" title="https://www.w3id.org/DWprov#_query"> <span>query</span> </a></li>
-  <li><a href="#https://www.w3id.org/DWprov#_why" title="https://www.w3id.org/DWprov#_why"> <span>why</span> </a></li>
+  <li><a href="#https://www.w3id.org/dwprov#_location" title="https://www.w3id.org/dwprov#_location"> <span>location</span> </a></li>
+  <li><a href="#https://www.w3id.org/dwprov#_query" title="https://www.w3id.org/dwprov#_query"> <span>query</span> </a></li>
+  <li><a href="#https://www.w3id.org/dwprov#_why" title="https://www.w3id.org/dwprov#_why"> <span>why</span> </a></li>
  </ul>
- <div class="entity" id="https://www.w3id.org/DWprov#_location">
+ <div class="entity" id="https://www.w3id.org/dwprov#_location">
   <h3>location<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#_location</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#_location</p>
   <div class="comment">
    <span class="markdown">this is an example for Where provenance</span>
   </div>
@@ -453,9 +453,9 @@ This section provides details for each class and property defined by DWprov.
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#_query">
+ <div class="entity" id="https://www.w3id.org/dwprov#_query">
   <h3>query<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#_query</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#_query</p>
   <div class="comment">
    <span class="markdown">This is an example for the provenance representation of a database query</span>
   </div>
@@ -464,16 +464,16 @@ This section provides details for each class and property defined by DWprov.
     has facts
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasProvenance" title="https://www.w3id.org/DWprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup> <a href="#https://www.w3id.org/DWprov#_why" title="https://www.w3id.org/DWprov#_why">why</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#https://www.w3id.org/dwprov#hasProvenance" title="https://www.w3id.org/dwprov#hasProvenance">hasProvenance</a> <sup class="type-op" title="object property">op</sup> <a href="#https://www.w3id.org/dwprov#_why" title="https://www.w3id.org/dwprov#_why">why</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#hasWhereDataProvenance" title="https://www.w3id.org/DWprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup> <a href="#https://www.w3id.org/DWprov#_location" title="https://www.w3id.org/DWprov#_location">location</a> <sup class="type-ni" title="named individual">ni</sup>
+    <a href="#https://www.w3id.org/dwprov#hasWhereDataProvenance" title="https://www.w3id.org/dwprov#hasWhereDataProvenance">hasWhereDataProvenance</a> <sup class="type-op" title="object property">op</sup> <a href="#https://www.w3id.org/dwprov#_location" title="https://www.w3id.org/dwprov#_location">location</a> <sup class="type-ni" title="named individual">ni</sup>
    </dd>
   </dl>
  </div>
- <div class="entity" id="https://www.w3id.org/DWprov#_why">
+ <div class="entity" id="https://www.w3id.org/dwprov#_why">
   <h3>why<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://www.w3id.org/DWprov#_why</p>
+  <p><strong>IRI:</strong> https://www.w3id.org/dwprov#_why</p>
   <div class="comment">
    <span class="markdown">This is an example for why provenance</span>
   </div>
@@ -482,7 +482,7 @@ This section provides details for each class and property defined by DWprov.
     belongs to
    </dt>
    <dd>
-    <a href="#https://www.w3id.org/DWprov#WitnessBase" title="https://www.w3id.org/DWprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
+    <a href="#https://www.w3id.org/dwprov#WitnessBase" title="https://www.w3id.org/dwprov#WitnessBase">witness bases</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     has facts

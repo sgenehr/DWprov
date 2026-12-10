@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="https://www.w3id.org/DWprov#"
-     xml:base="https://www.w3id.org/DWprov"
+<rdf:RDF xmlns="https://www.w3id.org/dwprov#"
+     xml:base="https://www.w3id.org/dwprov"
      xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -10,9 +10,9 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
-     xmlns:DWprov="https://www.w3id.org/DWprov#">
-    <owl:Ontology rdf:about="https://www.w3id.org/DWprov#">
-        <owl:versionIRI rdf:resource="https://www.w3id.org/DWprov/0.1.0"/>
+     xmlns:dwprov="https://www.w3id.org/dwprov#">
+    <owl:Ontology rdf:about="https://www.w3id.org/dwprov#">
+        <owl:versionIRI rdf:resource="https://www.w3id.org/dwprov/0.1.0"/>
         <owl:imports rdf:resource="http://www.w3.org/ns/prov-o-20130430"/>
         <terms:abstract xml:lang="en">abstract</terms:abstract>
         <terms:creator>Frank Krüger</terms:creator>
@@ -22,8 +22,8 @@
         <terms:hasVersion>0.1.0</terms:hasVersion>
         <terms:license xml:lang="en">This work is distributed under a Creative Commons Attribution License: https://creativecommons.org/licenses/by/4.0/</terms:license>
         <terms:title xml:lang="en">DWprov</terms:title>
-        <vann:preferredNamespacePrefix>DWprov</vann:preferredNamespacePrefix>
-        <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/DWprov#</vann:preferredNamespaceUri>
+        <vann:preferredNamespacePrefix>dwprov</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/dwprov#</vann:preferredNamespaceUri>
     </owl:Ontology>
     
 
@@ -246,12 +246,12 @@
     
 
 
-    <!-- https://www.w3id.org/DWprov#hasHowDataProvenance -->
+    <!-- https://www.w3id.org/dwprov#hasHowDataProvenance -->
 
 
-    <owl:ObjectProperty rdf:about="https://www.w3id.org/DWprov#hasHowDataProvenance">
-        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/DWprov#hasProvenance"/>
-        <rdfs:range rdf:resource="https://www.w3id.org/DWprov#ProvenancePolynomial"/>
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/dwprov#hasHowDataProvenance">
+        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/dwprov#hasProvenance"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/dwprov#ProvenancePolynomial"/>
         <rdfs:range>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
@@ -265,24 +265,24 @@ The how provenance is expected to be a node of type :ProvenancePolynomial contai
     
 
 
-    <!-- https://www.w3id.org/DWprov#hasProvenance -->
+    <!-- https://www.w3id.org/dwprov#hasProvenance -->
 
 
-    <owl:ObjectProperty rdf:about="https://www.w3id.org/DWprov#hasProvenance">
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/dwprov#hasProvenance">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
-        <rdfs:domain rdf:resource="https://www.w3id.org/DWprov#DatabaseQuery"/>
+        <rdfs:domain rdf:resource="https://www.w3id.org/dwprov#DatabaseQuery"/>
         <rdfs:label>hasProvenance</rdfs:label>
     </owl:ObjectProperty>
     
 
 
-    <!-- https://www.w3id.org/DWprov#hasWhereDataProvenance -->
+    <!-- https://www.w3id.org/dwprov#hasWhereDataProvenance -->
 
 
-    <owl:ObjectProperty rdf:about="https://www.w3id.org/DWprov#hasWhereDataProvenance">
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/dwprov#hasWhereDataProvenance">
         <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/prov#atLocation"/>
-        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/DWprov#hasProvenance"/>
-        <rdfs:range rdf:resource="https://www.w3id.org/DWprov#DatabaseLocation"/>
+        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/dwprov#hasProvenance"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/dwprov#DatabaseLocation"/>
         <rdfs:range>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
@@ -296,12 +296,12 @@ The where provenance is expected to be a node of type :DatabaseLocation containi
     
 
 
-    <!-- https://www.w3id.org/DWprov#hasWhyDataProvenance -->
+    <!-- https://www.w3id.org/dwprov#hasWhyDataProvenance -->
 
 
-    <owl:ObjectProperty rdf:about="https://www.w3id.org/DWprov#hasWhyDataProvenance">
-        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/DWprov#hasProvenance"/>
-        <rdfs:range rdf:resource="https://www.w3id.org/DWprov#WitnessBase"/>
+    <owl:ObjectProperty rdf:about="https://www.w3id.org/dwprov#hasWhyDataProvenance">
+        <rdfs:subPropertyOf rdf:resource="https://www.w3id.org/dwprov#hasProvenance"/>
+        <rdfs:range rdf:resource="https://www.w3id.org/dwprov#WitnessBase"/>
         <rdfs:range>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#value"/>
@@ -407,14 +407,14 @@ The why provenance is expected to be a node of type :WitnessBase containing the 
     
 
 
-    <!-- https://www.w3id.org/DWprov#DataObject -->
+    <!-- https://www.w3id.org/dwprov#DataObject -->
 
 
-    <owl:Class rdf:about="https://www.w3id.org/DWprov#DataObject">
+    <owl:Class rdf:about="https://www.w3id.org/dwprov#DataObject">
         <owl:equivalentClass>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://schema.org/hasPart"/>
-                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#DatabaseTuple"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/dwprov#DatabaseTuple"/>
             </owl:Restriction>
         </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
@@ -424,10 +424,10 @@ The why provenance is expected to be a node of type :WitnessBase containing the 
     
 
 
-    <!-- https://www.w3id.org/DWprov#DatabaseLocation -->
+    <!-- https://www.w3id.org/dwprov#DatabaseLocation -->
 
 
-    <owl:Class rdf:about="https://www.w3id.org/DWprov#DatabaseLocation">
+    <owl:Class rdf:about="https://www.w3id.org/dwprov#DatabaseLocation">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Location"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -441,10 +441,10 @@ The why provenance is expected to be a node of type :WitnessBase containing the 
     
 
 
-    <!-- https://www.w3id.org/DWprov#DatabaseOperation -->
+    <!-- https://www.w3id.org/dwprov#DatabaseOperation -->
 
 
-    <owl:Class rdf:about="https://www.w3id.org/DWprov#DatabaseOperation">
+    <owl:Class rdf:about="https://www.w3id.org/dwprov#DatabaseOperation">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
         <rdfs:comment>This class comprises operations such as Join, Union, etc.</rdfs:comment>
         <rdfs:label>Database operation</rdfs:label>
@@ -452,32 +452,32 @@ The why provenance is expected to be a node of type :WitnessBase containing the 
     
 
 
-    <!-- https://www.w3id.org/DWprov#DatabaseQuery -->
+    <!-- https://www.w3id.org/dwprov#DatabaseQuery -->
 
 
-    <owl:Class rdf:about="https://www.w3id.org/DWprov#DatabaseQuery">
+    <owl:Class rdf:about="https://www.w3id.org/dwprov#DatabaseQuery">
         <owl:equivalentClass>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://schema.org/hasPart"/>
-                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#DatabaseOperation"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/dwprov#DatabaseOperation"/>
             </owl:Restriction>
         </owl:equivalentClass>
         <owl:equivalentClass>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://www.w3id.org/DWprov#hasHowDataProvenance"/>
-                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#ProvenancePolynomial"/>
+                <owl:onProperty rdf:resource="https://www.w3id.org/dwprov#hasHowDataProvenance"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/dwprov#ProvenancePolynomial"/>
             </owl:Restriction>
         </owl:equivalentClass>
         <owl:equivalentClass>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://www.w3id.org/DWprov#hasWhereDataProvenance"/>
-                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#DatabaseLocation"/>
+                <owl:onProperty rdf:resource="https://www.w3id.org/dwprov#hasWhereDataProvenance"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/dwprov#DatabaseLocation"/>
             </owl:Restriction>
         </owl:equivalentClass>
         <owl:equivalentClass>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="https://www.w3id.org/DWprov#hasWhyDataProvenance"/>
-                <owl:someValuesFrom rdf:resource="https://www.w3id.org/DWprov#WitnessBase"/>
+                <owl:onProperty rdf:resource="https://www.w3id.org/dwprov#hasWhyDataProvenance"/>
+                <owl:someValuesFrom rdf:resource="https://www.w3id.org/dwprov#WitnessBase"/>
             </owl:Restriction>
         </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
@@ -487,10 +487,10 @@ The why provenance is expected to be a node of type :WitnessBase containing the 
     
 
 
-    <!-- https://www.w3id.org/DWprov#DatabaseTuple -->
+    <!-- https://www.w3id.org/dwprov#DatabaseTuple -->
 
 
-    <owl:Class rdf:about="https://www.w3id.org/DWprov#DatabaseTuple">
+    <owl:Class rdf:about="https://www.w3id.org/dwprov#DatabaseTuple">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
         <rdfs:comment>Within a database, a tuple is a set of attribute values. A set of tuples forms a non-empty database table. In a relational database, tuples are ordered by a schema.</rdfs:comment>
         <rdfs:label>tuple</rdfs:label>
@@ -498,10 +498,10 @@ The why provenance is expected to be a node of type :WitnessBase containing the 
     
 
 
-    <!-- https://www.w3id.org/DWprov#ProvenancePolynomial -->
+    <!-- https://www.w3id.org/dwprov#ProvenancePolynomial -->
 
 
-    <owl:Class rdf:about="https://www.w3id.org/DWprov#ProvenancePolynomial">
+    <owl:Class rdf:about="https://www.w3id.org/dwprov#ProvenancePolynomial">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -517,10 +517,10 @@ such as joins, unions, or aggregation.</rdfs:comment>
     
 
 
-    <!-- https://www.w3id.org/DWprov#WitnessBase -->
+    <!-- https://www.w3id.org/dwprov#WitnessBase -->
 
 
-    <owl:Class rdf:about="https://www.w3id.org/DWprov#WitnessBase">
+    <owl:Class rdf:about="https://www.w3id.org/dwprov#WitnessBase">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -546,32 +546,32 @@ such as joins, unions, or aggregation.</rdfs:comment>
     
 
 
-    <!-- https://www.w3id.org/DWprov#_location -->
+    <!-- https://www.w3id.org/dwprov#_location -->
 
 
-    <owl:NamedIndividual rdf:about="https://www.w3id.org/DWprov#_location">
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/dwprov#_location">
         <prov:value>ti_841</prov:value>
         <rdfs:comment>this is an example for Where provenance</rdfs:comment>
     </owl:NamedIndividual>
     
 
 
-    <!-- https://www.w3id.org/DWprov#_query -->
+    <!-- https://www.w3id.org/dwprov#_query -->
 
 
-    <owl:NamedIndividual rdf:about="https://www.w3id.org/DWprov#_query">
-        <hasProvenance rdf:resource="https://www.w3id.org/DWprov#_why"/>
-        <hasWhereDataProvenance rdf:resource="https://www.w3id.org/DWprov#_location"/>
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/dwprov#_query">
+        <hasProvenance rdf:resource="https://www.w3id.org/dwprov#_why"/>
+        <hasWhereDataProvenance rdf:resource="https://www.w3id.org/dwprov#_location"/>
         <rdfs:comment>This is an example for the provenance representation of a database query</rdfs:comment>
     </owl:NamedIndividual>
     
 
 
-    <!-- https://www.w3id.org/DWprov#_why -->
+    <!-- https://www.w3id.org/dwprov#_why -->
 
 
-    <owl:NamedIndividual rdf:about="https://www.w3id.org/DWprov#_why">
-        <rdf:type rdf:resource="https://www.w3id.org/DWprov#WitnessBase"/>
+    <owl:NamedIndividual rdf:about="https://www.w3id.org/dwprov#_why">
+        <rdf:type rdf:resource="https://www.w3id.org/dwprov#WitnessBase"/>
         <prov:value>{{ti_841},{ti_841},{ti_841}}</prov:value>
         <rdfs:comment>This is an example for why provenance</rdfs:comment>
     </owl:NamedIndividual>
@@ -590,9 +590,9 @@ such as joins, unions, or aggregation.</rdfs:comment>
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="https://www.w3id.org/DWprov#DatabaseLocation"/>
-            <rdf:Description rdf:about="https://www.w3id.org/DWprov#ProvenancePolynomial"/>
-            <rdf:Description rdf:about="https://www.w3id.org/DWprov#WitnessBase"/>
+            <rdf:Description rdf:about="https://www.w3id.org/dwprov#DatabaseLocation"/>
+            <rdf:Description rdf:about="https://www.w3id.org/dwprov#ProvenancePolynomial"/>
+            <rdf:Description rdf:about="https://www.w3id.org/dwprov#WitnessBase"/>
         </owl:members>
     </rdf:Description>
 </rdf:RDF>

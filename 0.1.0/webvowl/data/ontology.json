@@ -2,11 +2,11 @@
   "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
   "header" : {
     "languages" : [ "en", "undefined" ],
-    "baseIris" : [ "https://www.w3id.org/DWprov", "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://schema.org", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/ns/prov", "http://www.w3.org/2001/XMLSchema" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://schema.org", "http://www.w3.org/2002/07/owl", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/ns/prov", "http://www.w3.org/2001/XMLSchema", "https://www.w3id.org/dwprov" ],
     "title" : {
       "en" : "DWprov"
     },
-    "iri" : "https://www.w3id.org/DWprov#",
+    "iri" : "https://www.w3id.org/dwprov#",
     "author" : [ "Sascha Genehr", "Max Schröder", "Frank Krüger", "Tanja Auge" ],
     "other" : {
       "license" : [ {
@@ -45,19 +45,19 @@
       "preferredNamespacePrefix" : [ {
         "identifier" : "preferredNamespacePrefix",
         "language" : "undefined",
-        "value" : "DWprov",
-        "type" : "label"
-      } ],
-      "preferredNamespaceUri" : [ {
-        "identifier" : "preferredNamespaceUri",
-        "language" : "undefined",
-        "value" : "https://w3id.org/DWprov#",
+        "value" : "dwprov",
         "type" : "label"
       } ],
       "abstract" : [ {
         "identifier" : "abstract",
         "language" : "en",
         "value" : "abstract",
+        "type" : "label"
+      } ],
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
+        "language" : "undefined",
+        "value" : "https://w3id.org/dwprov#",
         "type" : "label"
       } ],
       "title" : [ {
@@ -76,184 +76,184 @@
     "id" : "1",
     "type" : "owl:Class"
   }, {
-    "id" : "10",
+    "id" : "4",
     "type" : "owl:Class"
   }, {
-    "id" : "19",
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "20",
     "type" : "owl:Class"
   }, {
     "id" : "5",
     "type" : "owl:Class"
   }, {
-    "id" : "17",
+    "id" : "18",
     "type" : "owl:Thing"
   }, {
-    "id" : "33",
+    "id" : "31",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "38",
+    "id" : "36",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "39",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "40",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "41",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "42",
-    "type" : "rdfs:Datatype"
+    "type" : "owl:unionOf"
   }, {
-    "id" : "43",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "44",
+    "id" : "46",
     "type" : "owl:unionOf"
   }, {
     "id" : "48",
     "type" : "owl:unionOf"
   }, {
-    "id" : "50",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "51",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "52",
-    "type" : "owl:Class"
-  }, {
-    "id" : "20",
-    "type" : "owl:Class"
-  }, {
     "id" : "49",
-    "type" : "owl:Class"
-  }, {
-    "id" : "12",
-    "type" : "owl:Class"
-  }, {
-    "id" : "55",
-    "type" : "owl:Class"
-  }, {
-    "id" : "45",
     "type" : "owl:unionOf"
   }, {
-    "id" : "62",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "56",
-    "type" : "owl:Class"
-  }, {
-    "id" : "64",
-    "type" : "owl:unionOf"
-  }, {
-    "id" : "68",
-    "type" : "owl:Class"
-  }, {
-    "id" : "66",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "40",
-    "type" : "owl:Class"
-  }, {
-    "id" : "71",
-    "type" : "owl:Class"
-  }, {
-    "id" : "31",
-    "type" : "owl:Class"
-  }, {
-    "id" : "46",
-    "type" : "owl:Class"
-  }, {
-    "id" : "28",
-    "type" : "owl:Class"
-  }, {
-    "id" : "13",
-    "type" : "owl:Class"
-  }, {
-    "id" : "2",
-    "type" : "owl:Class"
-  }, {
-    "id" : "6",
-    "type" : "owl:Class"
-  }, {
-    "id" : "27",
-    "type" : "owl:Class"
-  }, {
-    "id" : "104",
-    "type" : "owl:Class"
-  }, {
-    "id" : "29",
-    "type" : "owl:Class"
-  }, {
-    "id" : "106",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "89",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "26",
-    "type" : "owl:Class"
-  }, {
-    "id" : "60",
-    "type" : "owl:Class"
-  }, {
-    "id" : "108",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "36",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "113",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "88",
-    "type" : "owl:Thing"
-  }, {
-    "id" : "82",
-    "type" : "rdfs:Literal"
-  }, {
-    "id" : "100",
-    "type" : "owl:Class"
-  }, {
-    "id" : "3",
-    "type" : "owl:Class"
-  }, {
-    "id" : "101",
-    "type" : "owl:Class"
-  }, {
-    "id" : "15",
-    "type" : "owl:Class"
-  }, {
-    "id" : "23",
-    "type" : "owl:Class"
-  }, {
-    "id" : "102",
-    "type" : "owl:Class"
-  }, {
-    "id" : "136",
-    "type" : "owl:Class"
-  }, {
-    "id" : "14",
-    "type" : "owl:Class"
-  }, {
-    "id" : "30",
-    "type" : "owl:Class"
-  }, {
-    "id" : "73",
+    "id" : "50",
     "type" : "owl:Class"
   }, {
     "id" : "21",
     "type" : "owl:Class"
   }, {
+    "id" : "47",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:Class"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "53",
+    "type" : "owl:Class"
+  }, {
+    "id" : "43",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "65",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "54",
+    "type" : "owl:Class"
+  }, {
+    "id" : "67",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "71",
+    "type" : "owl:Class"
+  }, {
+    "id" : "69",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "38",
+    "type" : "owl:Class"
+  }, {
+    "id" : "74",
+    "type" : "owl:Class"
+  }, {
+    "id" : "64",
+    "type" : "owl:Class"
+  }, {
+    "id" : "28",
+    "type" : "owl:Class"
+  }, {
+    "id" : "44",
+    "type" : "owl:Class"
+  }, {
+    "id" : "14",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "26",
+    "type" : "owl:Class"
+  }, {
+    "id" : "103",
+    "type" : "owl:Class"
+  }, {
+    "id" : "105",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "106",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "24",
+    "type" : "owl:Class"
+  }, {
+    "id" : "61",
+    "type" : "owl:Class"
+  }, {
+    "id" : "108",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "56",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "113",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:Literal"
+  }, {
+    "id" : "63",
+    "type" : "owl:Thing"
+  }, {
+    "id" : "99",
+    "type" : "owl:Class"
+  }, {
+    "id" : "100",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  }, {
+    "id" : "101",
+    "type" : "owl:Class"
+  }, {
+    "id" : "136",
+    "type" : "owl:Class"
+  }, {
+    "id" : "15",
+    "type" : "owl:Class"
+  }, {
+    "id" : "22",
+    "type" : "owl:Class"
+  }, {
     "id" : "158",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "59",
+    "id" : "25",
     "type" : "owl:Class"
   }, {
-    "id" : "11",
+    "id" : "27",
     "type" : "owl:Class"
   }, {
-    "id" : "70",
+    "id" : "60",
     "type" : "owl:Class"
   }, {
-    "id" : "32",
+    "id" : "12",
+    "type" : "owl:Class"
+  }, {
+    "id" : "73",
+    "type" : "owl:Class"
+  }, {
+    "id" : "2",
+    "type" : "owl:Class"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "30",
     "type" : "owl:Class"
   } ],
   "classAttribute" : [ {
@@ -360,6 +360,19 @@
     "attributes" : [ "external" ],
     "id" : "1"
   }, {
+    "iri" : "https://www.w3id.org/dwprov#DatabaseTuple",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DatabaseTuple",
+      "undefined" : "tuple"
+    },
+    "comment" : {
+      "undefined" : "Within a database, a tuple is a set of attribute values. A set of tuples forms a non-empty database table. In a relational database, tuples are ordered by a schema."
+    },
+    "id" : "4",
+    "superClasses" : [ "5" ]
+  }, {
     "iri" : "http://www.w3.org/ns/prov#InstantaneousEvent",
     "baseIri" : "http://www.w3.org/ns/prov",
     "instances" : 0,
@@ -399,12 +412,12 @@
       "IRI-based" : "InstantaneousEvent",
       "undefined" : "InstantaneousEvent"
     },
-    "subClasses" : [ "11", "12", "13", "14", "15" ],
+    "subClasses" : [ "12", "13", "14", "15", "16" ],
     "comment" : {
       "en" : "An instantaneous event, or event for short, happens in the world and marks a change in the world, in its activities and in its entities. The term 'event' is commonly used in process algebra with a similar meaning. Events represent communications or interactions; they are assumed to be atomic and instantaneous."
     },
     "attributes" : [ "external" ],
-    "id" : "10"
+    "id" : "11"
   }, {
     "iri" : "http://www.w3.org/ns/prov#ActivityInfluence",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -439,13 +452,13 @@
       "IRI-based" : "ActivityInfluence",
       "undefined" : "ActivityInfluence"
     },
-    "subClasses" : [ "21", "12", "13" ],
+    "subClasses" : [ "22", "13", "14" ],
     "comment" : {
       "en" : "It is not recommended that the type ActivityInfluence be asserted without also asserting one of its more specific subclasses."
     },
     "attributes" : [ "external" ],
-    "id" : "19",
-    "superClasses" : [ "20" ]
+    "id" : "20",
+    "superClasses" : [ "21" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Entity",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -539,27 +552,41 @@
       "IRI-based" : "Entity",
       "undefined" : "Entity"
     },
-    "subClasses" : [ "27", "28", "29", "30", "31", "32", "23" ],
+    "subClasses" : [ "25", "26", "4", "27", "28", "29", "30" ],
     "attributes" : [ "external" ],
     "id" : "5"
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "17",
+    "id" : "18",
     "label" : {
       "undefined" : "Thing"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "33",
+    "id" : "31",
     "label" : {
       "IRI-based" : "dateTime"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "38",
+    "id" : "36",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "39",
+    "label" : {
+      "IRI-based" : "dateTime"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "40",
     "label" : {
       "IRI-based" : "dateTime"
     }
@@ -571,39 +598,25 @@
       "IRI-based" : "dateTime"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "42",
-    "label" : {
-      "IRI-based" : "dateTime"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#dateTime",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "43",
-    "label" : {
-      "IRI-based" : "dateTime"
-    }
+    "instances" : 0,
+    "union" : [ "1", "5", "38" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "42"
   }, {
     "instances" : 0,
-    "union" : [ "1", "5", "40" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "44"
+    "union" : [ "47", "11" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "46"
   }, {
     "instances" : 0,
-    "union" : [ "49", "10" ],
-    "attributes" : [ "anonymous", "union" ],
+    "union" : [ "1", "5", "38" ],
+    "attributes" : [ "union", "anonymous" ],
     "id" : "48"
   }, {
     "instances" : 0,
-    "union" : [ "1", "5", "40" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "50"
-  }, {
-    "instances" : 0,
-    "union" : [ "1", "5", "40" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "51"
+    "union" : [ "1", "5", "38" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "49"
   }, {
     "iri" : "http://www.w3.org/ns/prov#Person",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -651,8 +664,8 @@
       "undefined" : "Person"
     },
     "attributes" : [ "external" ],
-    "id" : "52",
-    "superClasses" : [ "40" ]
+    "id" : "50",
+    "superClasses" : [ "38" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Influence",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -705,12 +718,12 @@
       "IRI-based" : "Influence",
       "undefined" : "Influence"
     },
-    "subClasses" : [ "55", "56", "19" ],
+    "subClasses" : [ "53", "54", "20" ],
     "comment" : {
-      "en" : "Because prov:Influence is a broad relation, its most specific subclasses (e.g. prov:Communication, prov:Delegation, prov:End, prov:Revision, etc.) should be used when applicable."
+      "en" : "An instance of prov:Influence provides additional descriptions about the binary prov:wasInfluencedBy relation from some influenced Activity, Entity, or Agent to the influencing Activity, Entity, or Agent. For example, :stomach_ache prov:wasInfluencedBy :spoon; prov:qualifiedInfluence [ a prov:Influence; prov:entity :spoon; :foo :bar ] . Because prov:Influence is a broad relation, the more specific relations (Communication, Delegation, End, etc.) should be used when applicable."
     },
     "attributes" : [ "external" ],
-    "id" : "20"
+    "id" : "21"
   }, {
     "iri" : "http://www.w3.org/ns/prov#Association",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -767,8 +780,8 @@
       "en" : "An instance of prov:Association provides additional descriptions about the binary prov:wasAssociatedWith relation from an prov:Activity to some prov:Agent that had some responsiblity for it. For example, :baking prov:wasAssociatedWith :baker; prov:qualifiedAssociation [ a prov:Association; prov:agent :baker; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "49",
-    "superClasses" : [ "55" ]
+    "id" : "47",
+    "superClasses" : [ "53" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Generation",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -831,8 +844,21 @@
       "en" : "An instance of prov:Generation provides additional descriptions about the binary prov:wasGeneratedBy relation from a generated prov:Entity to the prov:Activity that generated it. For example, :cake prov:wasGeneratedBy :baking; prov:qualifiedGeneration [ a prov:Generation; prov:activity :baking; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "12",
-    "superClasses" : [ "10", "19" ]
+    "id" : "13",
+    "superClasses" : [ "11", "20" ]
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#DatabaseQuery",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DatabaseQuery",
+      "undefined" : "Database query"
+    },
+    "comment" : {
+      "undefined" : "A method to retrieve data from a database"
+    },
+    "id" : "3",
+    "superClasses" : [ "1" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#AgentInfluence",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -867,22 +893,22 @@
       "IRI-based" : "AgentInfluence",
       "undefined" : "AgentInfluence"
     },
-    "subClasses" : [ "59", "49", "60" ],
+    "subClasses" : [ "60", "47", "61" ],
     "comment" : {
-      "en" : "It is not recommended that the type AgentInfluence be asserted without also asserting one of its more specific subclasses."
+      "en" : "AgentInfluence provides additional descriptions of an Agent's binary influence upon any other kind of resource. Instances of AgentInfluence use the prov:agent property to cite the influencing Agent."
     },
     "attributes" : [ "external" ],
-    "id" : "55",
-    "superClasses" : [ "20" ]
+    "id" : "53",
+    "superClasses" : [ "21" ]
   }, {
     "instances" : 0,
-    "union" : [ "1", "5", "10", "40" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "45"
+    "union" : [ "1", "5", "11", "38" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "43"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "62",
+    "id" : "65",
     "label" : {
       "IRI-based" : "string"
     }
@@ -920,18 +946,18 @@
       "IRI-based" : "EntityInfluence",
       "undefined" : "EntityInfluence"
     },
-    "subClasses" : [ "11", "6", "14", "15" ],
+    "subClasses" : [ "12", "7", "15", "16" ],
     "comment" : {
-      "en" : "EntityInfluence provides additional descriptions of an Entity's binary influence upon any other kind of resource. Instances of EntityInfluence use the prov:entity property to cite the influencing Entity."
+      "en" : "It is not recommended that the type EntityInfluence be asserted without also asserting one of its more specific subclasses."
     },
     "attributes" : [ "external" ],
-    "id" : "56",
-    "superClasses" : [ "20" ]
+    "id" : "54",
+    "superClasses" : [ "21" ]
   }, {
     "instances" : 0,
-    "union" : [ "60", "6", "14", "15" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "64"
+    "union" : [ "61", "7", "15", "16" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "67"
   }, {
     "iri" : "http://www.w3.org/ns/prov#EmptyCollection",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -967,12 +993,12 @@
       "en" : "EmptyCollection"
     },
     "attributes" : [ "external" ],
-    "id" : "68",
-    "superClasses" : [ "31" ]
+    "id" : "71",
+    "superClasses" : [ "28" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "66",
+    "id" : "69",
     "label" : {
       "IRI-based" : "string"
     }
@@ -1022,9 +1048,9 @@
       "IRI-based" : "Agent",
       "undefined" : "Agent"
     },
-    "subClasses" : [ "52", "70", "71" ],
+    "subClasses" : [ "50", "73", "74" ],
     "attributes" : [ "external" ],
-    "id" : "40"
+    "id" : "38"
   }, {
     "iri" : "http://www.w3.org/ns/prov#SoftwareAgent",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1072,8 +1098,21 @@
       "undefined" : "SoftwareAgent"
     },
     "attributes" : [ "external" ],
-    "id" : "71",
-    "superClasses" : [ "40" ]
+    "id" : "74",
+    "superClasses" : [ "38" ]
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#DatabaseLocation",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DatabaseLocation",
+      "undefined" : "location in database"
+    },
+    "comment" : {
+      "undefined" : "A reference to a location of data within a database"
+    },
+    "id" : "64",
+    "superClasses" : [ "44" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Collection",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1114,9 +1153,9 @@
       "IRI-based" : "Collection",
       "undefined" : "Collection"
     },
-    "subClasses" : [ "68" ],
+    "subClasses" : [ "71" ],
     "attributes" : [ "external" ],
-    "id" : "31",
+    "id" : "28",
     "superClasses" : [ "5" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Location",
@@ -1200,22 +1239,9 @@
       "IRI-based" : "Location",
       "undefined" : "Location"
     },
-    "subClasses" : [ "73" ],
+    "subClasses" : [ "64" ],
     "attributes" : [ "external" ],
-    "id" : "46"
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#DatabaseTuple",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "DatabaseTuple",
-      "undefined" : "tuple"
-    },
-    "comment" : {
-      "undefined" : "Within a database, a tuple is a set of attribute values. A set of tuples forms a non-empty database table. In a relational database, tuples are ordered by a schema."
-    },
-    "id" : "28",
-    "superClasses" : [ "5" ]
+    "id" : "44"
   }, {
     "iri" : "http://www.w3.org/ns/prov#Invalidation",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1278,21 +1304,8 @@
       "en" : "An instance of prov:Invalidation provides additional descriptions about the binary prov:wasInvalidatedBy relation from an invalidated prov:Entity to the prov:Activity that invalidated it. For example, :uncracked_egg prov:wasInvalidatedBy :baking; prov:qualifiedInvalidation [ a prov:Invalidation; prov:activity :baking; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "13",
-    "superClasses" : [ "10", "19" ]
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#DatabaseOperation",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "DatabaseOperation",
-      "undefined" : "Database operation"
-    },
-    "comment" : {
-      "undefined" : "This class comprises operations such as Join, Union, etc."
-    },
-    "id" : "2",
-    "superClasses" : [ "1" ]
+    "id" : "14",
+    "superClasses" : [ "11", "20" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Derivation",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1351,13 +1364,13 @@
       "IRI-based" : "Derivation",
       "undefined" : "Derivation"
     },
-    "subClasses" : [ "100", "101", "102" ],
+    "subClasses" : [ "99", "100", "101" ],
     "comment" : {
       "en" : "The more specific forms of prov:Derivation (i.e., prov:Revision, prov:Quotation, prov:PrimarySource) should be asserted if they apply."
     },
     "attributes" : [ "external" ],
-    "id" : "6",
-    "superClasses" : [ "56" ]
+    "id" : "7",
+    "superClasses" : [ "54" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Bundle",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1402,29 +1415,16 @@
       "en" : "Note that there are kinds of bundles (e.g. handwritten letters, audio recordings, etc.) that are not expressed in PROV-O, but can be still be described by PROV-O."
     },
     "attributes" : [ "external" ],
-    "id" : "27",
+    "id" : "26",
     "superClasses" : [ "5" ]
   }, {
     "instances" : 0,
-    "union" : [ "20", "48" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "104"
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#ProvenancePolynomial",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "ProvenancePolynomial",
-      "undefined" : "provenance polynomial"
-    },
-    "comment" : {
-      "undefined" : "Provenance polynomials (also known as semiring provenance),\nwhich describe how a result is constructed via relational operations\nsuch as joins, unions, or aggregation."
-    },
-    "id" : "29",
-    "superClasses" : [ "5" ]
+    "union" : [ "21", "46" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "103"
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "106",
+    "id" : "105",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
@@ -1432,15 +1432,15 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "89",
+    "id" : "106",
     "label" : {
       "undefined" : "Thing"
     }
   }, {
     "instances" : 0,
-    "union" : [ "20", "64" ],
-    "attributes" : [ "anonymous", "union" ],
-    "id" : "26"
+    "union" : [ "21", "67" ],
+    "attributes" : [ "union", "anonymous" ],
+    "id" : "24"
   }, {
     "iri" : "http://www.w3.org/ns/prov#Delegation",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1497,8 +1497,8 @@
       "en" : "An instance of prov:Delegation provides additional descriptions about the binary prov:actedOnBehalfOf relation from a performing prov:Agent to some prov:Agent for whom it was performed. For example, :mixing prov:wasAssociatedWith :toddler . :toddler prov:actedOnBehalfOf :mother; prov:qualifiedDelegation [ a prov:Delegation; prov:entity :mother; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "60",
-    "superClasses" : [ "55" ]
+    "id" : "61",
+    "superClasses" : [ "53" ]
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
@@ -1509,7 +1509,7 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "36",
+    "id" : "56",
     "label" : {
       "undefined" : "Thing"
     }
@@ -1521,18 +1521,18 @@
       "undefined" : "Thing"
     }
   }, {
-    "iri" : "http://www.w3.org/2002/07/owl#Thing",
-    "baseIri" : "http://owl2vowl.de",
-    "id" : "88",
-    "label" : {
-      "undefined" : "Thing"
-    }
-  }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
-    "id" : "82",
+    "id" : "84",
     "label" : {
       "IRI-based" : "Literal",
       "undefined" : "Literal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2002/07/owl#Thing",
+    "baseIri" : "http://owl2vowl.de",
+    "id" : "63",
+    "label" : {
+      "undefined" : "Thing"
     }
   }, {
     "iri" : "http://www.w3.org/ns/prov#Quotation",
@@ -1590,21 +1590,8 @@
       "en" : "An instance of prov:Quotation provides additional descriptions about the binary prov:wasQuotedFrom relation from some taken prov:Entity from an earlier, larger prov:Entity. For example, :here_is_looking_at_you_kid prov:wasQuotedFrom :casablanca_script; prov:qualifiedQuotation [ a prov:Quotation; prov:entity :casablanca_script; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "100",
-    "superClasses" : [ "6" ]
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#DatabaseQuery",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "DatabaseQuery",
-      "undefined" : "Database query"
-    },
-    "comment" : {
-      "undefined" : "A method to retrieve data from a database"
-    },
-    "id" : "3",
-    "superClasses" : [ "1" ]
+    "id" : "99",
+    "superClasses" : [ "7" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#PrimarySource",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1661,8 +1648,8 @@
       "en" : "An instance of prov:PrimarySource provides additional descriptions about the binary prov:hadPrimarySource relation from some secondary prov:Entity to an earlier, primary prov:Entity. For example, :blog prov:hadPrimarySource :newsArticle; prov:qualifiedPrimarySource [ a prov:PrimarySource; prov:entity :newsArticle; :foo :bar ] ."
     },
     "attributes" : [ "external" ],
-    "id" : "101",
-    "superClasses" : [ "6" ]
+    "id" : "100",
+    "superClasses" : [ "7" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Start",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1725,31 +1712,8 @@
       "en" : "An instance of prov:Start provides additional descriptions about the binary prov:wasStartedBy relation from some started prov:Activity to an prov:Entity that started it. For example, :foot_race prov:wasStartedBy :bang; prov:qualifiedStart [ a prov:Start; prov:entity :bang; :foo :bar; prov:atTime '2012-03-09T08:05:08-05:00'^^xsd:dateTime ] ."
     },
     "attributes" : [ "external" ],
-    "id" : "15",
-    "superClasses" : [ "56", "10" ]
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#WitnessBase",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "WitnessBase",
-      "undefined" : "witness bases"
-    },
-    "individuals" : [ {
-      "iri" : "https://www.w3id.org/DWprov#_why",
-      "baseIri" : "https://www.w3id.org/DWprov",
-      "comment" : {
-        "undefined" : "This is an example for why provenance"
-      },
-      "labels" : {
-        "IRI-based" : "_why"
-      }
-    } ],
-    "comment" : {
-      "undefined" : "Witness bases identify minimal sets of input tuples that justify the existence of a result, answering why a result holds."
-    },
-    "id" : "23",
-    "superClasses" : [ "5" ]
+    "id" : "16",
+    "superClasses" : [ "54", "11" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Revision",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1806,8 +1770,8 @@
       "en" : "An instance of prov:Revision provides additional descriptions about the binary prov:wasRevisionOf relation from some newer prov:Entity to an earlier prov:Entity. For example, :draft_2 prov:wasRevisionOf :draft_1; prov:qualifiedRevision [ a prov:Revision; prov:entity :draft_1; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "102",
-    "superClasses" : [ "6" ]
+    "id" : "101",
+    "superClasses" : [ "7" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Role",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -1924,34 +1888,8 @@
       "en" : "An instance of prov:End provides additional descriptions about the binary prov:wasEndedBy relation from some ended prov:Activity to an prov:Entity that ended it. For example, :ball_game prov:wasEndedBy :buzzer; prov:qualifiedEnd [ a prov:End; prov:entity :buzzer; :foo :bar; prov:atTime '2012-03-09T08:05:08-05:00'^^xsd:dateTime ]."
     },
     "attributes" : [ "external" ],
-    "id" : "14",
-    "superClasses" : [ "56", "10" ]
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#DataObject",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "DataObject",
-      "undefined" : "data object"
-    },
-    "comment" : {
-      "undefined" : "A data object is a set of tuples from one or multiple tables."
-    },
-    "id" : "30",
-    "superClasses" : [ "5" ]
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#DatabaseLocation",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "DatabaseLocation",
-      "undefined" : "location in database"
-    },
-    "comment" : {
-      "undefined" : "A reference to a location of data within a database"
-    },
-    "id" : "73",
-    "superClasses" : [ "46" ]
+    "id" : "15",
+    "superClasses" : [ "54", "11" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Communication",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -2014,8 +1952,8 @@
       "en" : "An instance of prov:Communication provides additional descriptions about the binary prov:wasInformedBy relation from an informed prov:Activity to the prov:Activity that informed it. For example, :you_jumping_off_bridge prov:wasInformedBy :everyone_else_jumping_off_bridge; prov:qualifiedCommunication [ a prov:Communication; prov:activity :everyone_else_jumping_off_bridge; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "21",
-    "superClasses" : [ "19" ]
+    "id" : "22",
+    "superClasses" : [ "20" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -2023,6 +1961,32 @@
     "label" : {
       "IRI-based" : "string"
     }
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#DataObject",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DataObject",
+      "undefined" : "data object"
+    },
+    "comment" : {
+      "undefined" : "A data object is a set of tuples from one or multiple tables."
+    },
+    "id" : "25",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#ProvenancePolynomial",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "ProvenancePolynomial",
+      "undefined" : "provenance polynomial"
+    },
+    "comment" : {
+      "undefined" : "Provenance polynomials (also known as semiring provenance),\nwhich describe how a result is constructed via relational operations\nsuch as joins, unions, or aggregation."
+    },
+    "id" : "27",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Attribution",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -2085,8 +2049,8 @@
       "en" : "An instance of prov:Attribution provides additional descriptions about the binary prov:wasAttributedTo relation from an prov:Entity to some prov:Agent that had some responsible for it. For example, :cake prov:wasAttributedTo :baker; prov:qualifiedAttribution [ a prov:Attribution; prov:entity :baker; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "59",
-    "superClasses" : [ "55" ]
+    "id" : "60",
+    "superClasses" : [ "53" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Usage",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -2149,8 +2113,8 @@
       "en" : "An instance of prov:Usage provides additional descriptions about the binary prov:used relation from some prov:Activity to an prov:Entity that it used. For example, :keynote prov:used :podium; prov:qualifiedUsage [ a prov:Usage; prov:entity :podium; :foo :bar ]."
     },
     "attributes" : [ "external" ],
-    "id" : "11",
-    "superClasses" : [ "56", "10" ]
+    "id" : "12",
+    "superClasses" : [ "54", "11" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Organization",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -2198,8 +2162,21 @@
       "undefined" : "Organization"
     },
     "attributes" : [ "external" ],
-    "id" : "70",
-    "superClasses" : [ "40" ]
+    "id" : "73",
+    "superClasses" : [ "38" ]
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#DatabaseOperation",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "DatabaseOperation",
+      "undefined" : "Database operation"
+    },
+    "comment" : {
+      "undefined" : "This class comprises operations such as Join, Union, etc."
+    },
+    "id" : "2",
+    "superClasses" : [ "1" ]
   }, {
     "iri" : "http://www.w3.org/ns/prov#Plan",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -2255,90 +2232,113 @@
       "en" : "There exist no prescriptive requirement on the nature of plans, their representation, the actions or steps they consist of, or their intended goals. Since plans may evolve over time, it may become necessary to track their provenance, so plans themselves are entities. Representing the plan explicitly in the provenance can be useful for various tasks: for example, to validate the execution as represented in the provenance record, to manage expectation failures, or to provide explanations."
     },
     "attributes" : [ "external" ],
-    "id" : "32",
+    "id" : "29",
+    "superClasses" : [ "5" ]
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#WitnessBase",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "WitnessBase",
+      "undefined" : "witness bases"
+    },
+    "individuals" : [ {
+      "iri" : "https://www.w3id.org/dwprov#_why",
+      "baseIri" : "https://www.w3id.org/dwprov",
+      "comment" : {
+        "undefined" : "This is an example for why provenance"
+      },
+      "labels" : {
+        "IRI-based" : "_why"
+      }
+    } ],
+    "comment" : {
+      "undefined" : "Witness bases identify minimal sets of input tuples that justify the existence of a result, answering why a result holds."
+    },
+    "id" : "30",
     "superClasses" : [ "5" ]
   } ],
   "property" : [ {
-    "id" : "4",
+    "id" : "6",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "8",
+    "id" : "9",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "16",
+    "id" : "17",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "22",
+    "id" : "23",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "25",
+    "id" : "32",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "34",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "35",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "39",
+    "id" : "33",
     "type" : "owl:objectProperty"
   }, {
     "id" : "37",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "53",
+    "id" : "35",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "57",
+    "id" : "51",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "55",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "58",
+    "id" : "34",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "61",
+    "id" : "59",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "63",
+    "id" : "62",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "45",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "66",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "65",
+    "id" : "68",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "67",
-    "type" : "owl:someValuesFrom"
-  }, {
-    "id" : "69",
+    "id" : "70",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "72",
-    "type" : "owl:someValuesFrom"
-  }, {
-    "id" : "74",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "75",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "76",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:someValuesFrom"
   }, {
     "id" : "77",
-    "type" : "owl:objectProperty"
+    "type" : "owl:someValuesFrom"
   }, {
     "id" : "78",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "79",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "80",
-    "type" : "owl:objectProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "81",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "82",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "83",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "85",
     "type" : "owl:objectProperty"
@@ -2346,8 +2346,8 @@
     "id" : "87",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "47",
-    "type" : "owl:objectProperty"
+    "id" : "89",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "90",
     "type" : "rdfs:SubClassOf"
@@ -2376,13 +2376,10 @@
     "id" : "98",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "99",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "103",
+    "id" : "102",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "105",
+    "id" : "104",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "107",
@@ -2406,14 +2403,14 @@
     "id" : "118",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "54",
+    "id" : "52",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "119",
     "type" : "owl:objectProperty"
   }, {
     "id" : "120",
     "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "119",
-    "type" : "owl:objectProperty"
   }, {
     "id" : "121",
     "type" : "rdfs:SubClassOf"
@@ -2424,7 +2421,7 @@
     "id" : "123",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "86",
+    "id" : "88",
     "type" : "owl:objectProperty"
   }, {
     "id" : "124",
@@ -2434,9 +2431,6 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "125",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "24",
     "type" : "owl:objectProperty"
   }, {
     "id" : "126",
@@ -2472,13 +2466,16 @@
     "id" : "137",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "18",
+    "id" : "19",
     "type" : "owl:objectProperty"
   }, {
     "id" : "138",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "139",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "57",
     "type" : "owl:objectProperty"
   }, {
     "id" : "140",
@@ -2490,7 +2487,7 @@
     "id" : "142",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "84",
+    "id" : "86",
     "type" : "owl:objectProperty"
   }, {
     "id" : "144",
@@ -2526,7 +2523,7 @@
     "id" : "152",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "9",
+    "id" : "10",
     "type" : "owl:objectProperty"
   }, {
     "id" : "155",
@@ -2537,6 +2534,9 @@
   }, {
     "id" : "157",
     "type" : "owl:someValuesFrom"
+  }, {
+    "id" : "58",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "159",
     "type" : "owl:disjointWith"
@@ -2574,25 +2574,25 @@
     "id" : "167",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "7",
+    "id" : "8",
     "type" : "owl:objectProperty"
   } ],
   "propertyAttribute" : [ {
     "iri" : "http://www.w3.org/ns/prov#qualifiedDerivation",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "6",
+    "range" : "7",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "qualifiedDerivationOf",
-        "type" : "label"
-      } ],
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
         "language" : "undefined",
         "value" : "http://www.w3.org/ns/prov#Derivation",
         "type" : "iri"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "qualifiedDerivationOf",
+        "type" : "label"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -2623,13 +2623,13 @@
       "IRI-based" : "qualifiedDerivation",
       "undefined" : "qualifiedDerivation"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "5",
     "comment" : {
       "en" : "If this Entity prov:wasDerivedFrom Entity :e, then it can qualify how it was derived using prov:qualifiedDerivation [ a prov:Derivation;  prov:entity :e; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "4"
+    "attributes" : [ "object", "external" ],
+    "id" : "6"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasStartedBy",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -2675,17 +2675,17 @@
       "IRI-based" : "wasStartedBy",
       "undefined" : "wasStartedBy"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "1",
     "comment" : {
       "en" : "Start is when an activity is deemed to have started. A start may refer to an entity, known as trigger, that initiated the activity."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "8"
+    "attributes" : [ "object", "external" ],
+    "id" : "9"
   }, {
     "iri" : "http://www.w3.org/ns/prov#specializationOf",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "17",
+    "range" : "18",
     "annotations" : {
       "inverse" : [ {
         "identifier" : "inverse",
@@ -2746,35 +2746,20 @@
       "IRI-based" : "specializationOf",
       "undefined" : "specializationOf"
     },
-    "superproperty" : [ "18" ],
+    "superproperty" : [ "19" ],
     "domain" : "5",
-    "attributes" : [ "external", "object" ],
-    "id" : "16"
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#hasWhyDataProvenance",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "range" : "23",
-    "label" : {
-      "IRI-based" : "hasWhyDataProvenance",
-      "undefined" : "hasWhyDataProvenance"
-    },
-    "superproperty" : [ "24" ],
-    "domain" : "0",
-    "comment" : {
-      "undefined" : "This property links a result of a database query with the why data provenance information.\nThe why provenance is expected to be a node of type :WitnessBase containing the provenance information in the form of a string linked by the prov:value data property."
-    },
-    "attributes" : [ "object" ],
-    "id" : "22"
+    "attributes" : [ "object", "external" ],
+    "id" : "17"
   }, {
     "iri" : "http://www.w3.org/ns/prov#hadActivity",
     "baseIri" : "http://www.w3.org/ns/prov",
     "range" : "1",
     "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Activity",
-        "type" : "iri"
+      "editorialNote" : [ {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "The multiple rdfs:domain assertions are intended. One is simpler and works for OWL-RL, the union is more specific but is not recognized by OWL-RL.",
+        "type" : "label"
       } ],
       "inverse" : [ {
         "identifier" : "inverse",
@@ -2782,11 +2767,11 @@
         "value" : "wasActivityOfInfluence",
         "type" : "label"
       } ],
-      "editorialNote" : [ {
-        "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "The multiple rdfs:domain assertions are intended. One is simpler and works for OWL-RL, the union is more specific but is not recognized by OWL-RL.",
-        "type" : "label"
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#Activity",
+        "type" : "iri"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -2811,29 +2796,29 @@
       "IRI-based" : "hadActivity",
       "undefined" : "hadActivity"
     },
-    "domain" : "26",
+    "domain" : "24",
     "comment" : {
       "en" : "The _optional_ Activity of an Influence, which used, generated, invalidated, or was the responsibility of some Entity. This property is _not_ used by ActivityInfluence (use prov:activity instead).",
       "undefined" : "This property has multiple RDFS domains to suit multiple OWL Profiles. See <a href=\"#owl-profile\">PROV-O OWL Profile</a>."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "25"
+    "attributes" : [ "object", "external" ],
+    "id" : "23"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedEnd",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "14",
+    "range" : "15",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "qualifiedEndOf",
-        "type" : "label"
-      } ],
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
         "language" : "undefined",
         "value" : "http://www.w3.org/ns/prov#End",
         "type" : "iri"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "qualifiedEndOf",
+        "type" : "label"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -2864,28 +2849,28 @@
       "IRI-based" : "qualifiedEnd",
       "undefined" : "qualifiedEnd"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "1",
     "comment" : {
       "en" : "If this Activity prov:wasEndedBy Entity :e1, then it can qualify how it was ended using prov:qualifiedEnd [ a prov:End;  prov:entity :e1; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "34"
+    "attributes" : [ "object", "external" ],
+    "id" : "32"
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#topObjectProperty",
     "baseIri" : "http://www.w3.org/2002/07/owl",
-    "range" : "36",
+    "range" : "0",
     "label" : {
       "IRI-based" : "topObjectProperty"
     },
-    "domain" : "36",
-    "subproperty" : [ "24", "37" ],
-    "attributes" : [ "external", "object" ],
-    "id" : "35"
+    "domain" : "0",
+    "subproperty" : [ "34", "35" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "33"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasAssociatedWith",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "40",
+    "range" : "38",
     "annotations" : {
       "inverse" : [ {
         "identifier" : "inverse",
@@ -2927,29 +2912,18 @@
       "IRI-based" : "wasAssociatedWith",
       "undefined" : "wasAssociatedWith"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "1",
     "comment" : {
       "en" : "An prov:Agent that had some (unspecified) responsibility for the occurrence of this prov:Activity."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "39"
+    "attributes" : [ "object", "external" ],
+    "id" : "37"
   }, {
     "iri" : "http://www.w3.org/ns/prov#atLocation",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "46",
+    "range" : "44",
     "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Location",
-        "type" : "iri"
-      }, {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Location",
-        "type" : "iri"
-      } ],
       "editorialNote" : [ {
         "identifier" : "editorialNote",
         "language" : "en",
@@ -2958,17 +2932,17 @@
       }, {
         "identifier" : "editorialNote",
         "language" : "en",
-        "value" : "The naming of prov:atLocation parallels prov:atTime, and is not named prov:hadLocation to avoid conflicting with the convention that prov:had* properties are used on prov:Influence classes.",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "The naming of prov:atLocation parallels prov:atTime, and is not named prov:hadLocation to avoid conflicting with the convention that prov:had* properties are used on prov:Influence classes.",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
-        "language" : "en",
         "value" : "This property is not functional because the many values could be at a variety of granularies (In this building, in this room, in that chair).",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "The naming of prov:atLocation parallels prov:atTime, and is not named prov:hadLocation to avoid conflicting with the convention that prov:had* properties are used on prov:Influence classes.",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "The naming of prov:atLocation parallels prov:atTime, and is not named prov:hadLocation to avoid conflicting with the convention that prov:had* properties are used on prov:Influence classes.",
         "type" : "label"
       } ],
       "inverse" : [ {
@@ -2981,6 +2955,17 @@
         "language" : "undefined",
         "value" : "locationOf",
         "type" : "label"
+      } ],
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#Location",
+        "type" : "iri"
+      }, {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#Location",
+        "type" : "iri"
       } ],
       "isDefinedBy" : [ {
         "identifier" : "isDefinedBy",
@@ -3015,19 +3000,19 @@
       "IRI-based" : "atLocation",
       "undefined" : "atLocation"
     },
-    "superproperty" : [ "35" ],
-    "domain" : "45",
-    "subproperty" : [ "47" ],
+    "superproperty" : [ "33" ],
+    "domain" : "43",
+    "subproperty" : [ "45" ],
     "comment" : {
       "en" : "The Location of any resource.",
       "undefined" : "This property has multiple RDFS domains to suit multiple OWL Profiles. See <a href=\"#owl-profile\">PROV-O OWL Profile</a>."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "37"
+    "attributes" : [ "object", "external" ],
+    "id" : "35"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasRevisionOf",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "17",
+    "range" : "18",
     "annotations" : {
       "inverse" : [ {
         "identifier" : "inverse",
@@ -3069,17 +3054,17 @@
       "IRI-based" : "wasRevisionOf",
       "undefined" : "wasRevisionOf"
     },
-    "superproperty" : [ "54" ],
+    "superproperty" : [ "52" ],
     "domain" : "5",
     "comment" : {
       "en" : "A revision is a derivation that revises an entity into a revised version."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "53"
+    "attributes" : [ "object", "external" ],
+    "id" : "51"
   }, {
     "iri" : "http://www.w3.org/ns/prov#endedAtTime",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "38",
+    "range" : "36",
     "annotations" : {
       "editorialNote" : [ {
         "identifier" : "editorialNote",
@@ -3125,8 +3110,21 @@
     "comment" : {
       "en" : "The time at which an activity ended. See also prov:startedAtTime."
     },
-    "attributes" : [ "external", "datatype" ],
-    "id" : "57"
+    "attributes" : [ "datatype", "external" ],
+    "id" : "55"
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#hasProvenance",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "range" : "56",
+    "label" : {
+      "IRI-based" : "hasProvenance",
+      "undefined" : "hasProvenance"
+    },
+    "superproperty" : [ "33" ],
+    "domain" : "3",
+    "subproperty" : [ "45", "57", "58" ],
+    "attributes" : [ "object" ],
+    "id" : "34"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasEndedBy",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -3172,17 +3170,17 @@
       "IRI-based" : "wasEndedBy",
       "undefined" : "wasEndedBy"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "1",
     "comment" : {
       "en" : "End is when an activity is deemed to have ended. An end may refer to an entity, known as trigger, that terminated the activity."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "58"
+    "attributes" : [ "object", "external" ],
+    "id" : "59"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedCommunication",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "21",
+    "range" : "22",
     "annotations" : {
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
@@ -3225,17 +3223,32 @@
       "IRI-based" : "qualifiedCommunication",
       "undefined" : "qualifiedCommunication"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "1",
     "comment" : {
       "en" : "If this Activity prov:wasInformedBy Activity :a, then it can qualify how it was influenced using prov:qualifiedCommunication [ a prov:Communication;  prov:activity :a; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "61"
+    "attributes" : [ "object", "external" ],
+    "id" : "62"
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#hasWhereDataProvenance",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "range" : "64",
+    "label" : {
+      "IRI-based" : "hasWhereDataProvenance",
+      "undefined" : "hasWhereDataProvenance"
+    },
+    "superproperty" : [ "34", "35" ],
+    "domain" : "63",
+    "comment" : {
+      "undefined" : "This property links a result of a database query with the where data provenance information.\nThe where provenance is expected to be a node of type :DatabaseLocation containing the provenance information in the form of a string linked by the prov:value data property."
+    },
+    "attributes" : [ "object" ],
+    "id" : "45"
   }, {
     "iri" : "http://www.w3.org/ns/prov#generatedAtTime",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "43",
+    "range" : "41",
     "annotations" : {
       "editorialNote" : [ {
         "identifier" : "editorialNote",
@@ -3264,12 +3277,12 @@
       "qualifiedForm" : [ {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#atTime",
+        "value" : "http://www.w3.org/ns/prov#Generation",
         "type" : "iri"
       }, {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Generation",
+        "value" : "http://www.w3.org/ns/prov#atTime",
         "type" : "iri"
       } ]
     },
@@ -3281,27 +3294,27 @@
     "comment" : {
       "en" : "The time at which an entity was completely created and is available for use."
     },
-    "attributes" : [ "external", "datatype" ],
-    "id" : "63"
+    "attributes" : [ "datatype", "external" ],
+    "id" : "66"
   }, {
     "iri" : "http://www.w3.org/ns/prov#value",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "66",
+    "range" : "69",
     "annotations" : {
       "editorialNote" : [ {
         "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
         "language" : "undefined",
         "value" : "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
         "type" : "label"
       }, {
         "identifier" : "editorialNote",
@@ -3375,9 +3388,134 @@
       "IRI-based" : "value",
       "undefined" : "value"
     },
-    "domain" : "29",
-    "attributes" : [ "external", "someValues", "datatype" ],
-    "id" : "65"
+    "domain" : "27",
+    "attributes" : [ "someValues", "datatype", "external" ],
+    "id" : "68"
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#hasHowDataProvenance",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "hasHowDataProvenance",
+      "undefined" : "hasHowDataProvenance"
+    },
+    "superproperty" : [ "34" ],
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "This property links a result of a database query with the how data provenance information.\nThe how provenance is expected to be a node of type :ProvenancePolynomial containing the provenance information in the form of a string linked by the prov:value data property."
+    },
+    "attributes" : [ "someValues", "object" ],
+    "id" : "70"
+  }, {
+    "iri" : "http://www.w3.org/ns/prov#value",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "range" : "65",
+    "annotations" : {
+      "editorialNote" : [ {
+        "identifier" : "editorialNote",
+        "language" : "undefined",
+        "value" : "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "undefined",
+        "value" : "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue",
+        "type" : "label"
+      } ],
+      "component" : [ {
+        "identifier" : "component",
+        "language" : "undefined",
+        "value" : "entities-activities",
+        "type" : "label"
+      }, {
+        "identifier" : "component",
+        "language" : "undefined",
+        "value" : "entities-activities",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov-o#",
+        "type" : "iri"
+      }, {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov-o#",
+        "type" : "iri"
+      } ],
+      "IAO_0000412" : [ {
+        "identifier" : "IAO_0000412",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov-o-20130430",
+        "type" : "label"
+      } ],
+      "dm" : [ {
+        "identifier" : "dm",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-attribute-value",
+        "type" : "label"
+      }, {
+        "identifier" : "dm",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-attribute-value",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Provides a value that is a direct representation of an entity.",
+        "type" : "label"
+      }, {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Provides a value that is a direct representation of an entity.",
+        "type" : "label"
+      } ],
+      "category" : [ {
+        "identifier" : "category",
+        "language" : "undefined",
+        "value" : "expanded",
+        "type" : "label"
+      }, {
+        "identifier" : "category",
+        "language" : "undefined",
+        "value" : "expanded",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "value",
+      "undefined" : "value"
+    },
+    "domain" : "30",
+    "attributes" : [ "someValues", "datatype", "external" ],
+    "id" : "72"
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#hasWhereDataProvenance",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "range" : "64",
+    "label" : {
+      "IRI-based" : "hasWhereDataProvenance",
+      "undefined" : "hasWhereDataProvenance"
+    },
+    "superproperty" : [ "34", "35" ],
+    "domain" : "3",
+    "comment" : {
+      "undefined" : "This property links a result of a database query with the where data provenance information.\nThe where provenance is expected to be a node of type :DatabaseLocation containing the provenance information in the form of a string linked by the prov:value data property."
+    },
+    "attributes" : [ "someValues", "object" ],
+    "id" : "75"
   }, {
     "iri" : "http://schema.org/hasPart",
     "baseIri" : "http://schema.org",
@@ -3386,153 +3524,28 @@
       "IRI-based" : "hasPart"
     },
     "domain" : "3",
-    "attributes" : [ "external", "object", "someValues" ],
-    "id" : "67"
+    "attributes" : [ "someValues", "object", "external" ],
+    "id" : "76"
   }, {
-    "iri" : "http://www.w3.org/ns/prov#value",
-    "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "62",
-    "annotations" : {
-      "editorialNote" : [ {
-        "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
-        "language" : "undefined",
-        "value" : "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
-        "language" : "undefined",
-        "value" : "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue",
-        "type" : "label"
-      } ],
-      "component" : [ {
-        "identifier" : "component",
-        "language" : "undefined",
-        "value" : "entities-activities",
-        "type" : "label"
-      }, {
-        "identifier" : "component",
-        "language" : "undefined",
-        "value" : "entities-activities",
-        "type" : "label"
-      } ],
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov-o#",
-        "type" : "iri"
-      }, {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov-o#",
-        "type" : "iri"
-      } ],
-      "IAO_0000412" : [ {
-        "identifier" : "IAO_0000412",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov-o-20130430",
-        "type" : "label"
-      } ],
-      "dm" : [ {
-        "identifier" : "dm",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-attribute-value",
-        "type" : "label"
-      }, {
-        "identifier" : "dm",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/TR/2013/REC-prov-dm-20130430/#term-attribute-value",
-        "type" : "label"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Provides a value that is a direct representation of an entity.",
-        "type" : "label"
-      }, {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Provides a value that is a direct representation of an entity.",
-        "type" : "label"
-      } ],
-      "category" : [ {
-        "identifier" : "category",
-        "language" : "undefined",
-        "value" : "expanded",
-        "type" : "label"
-      }, {
-        "identifier" : "category",
-        "language" : "undefined",
-        "value" : "expanded",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "value",
-      "undefined" : "value"
-    },
-    "domain" : "23",
-    "attributes" : [ "external", "someValues", "datatype" ],
-    "id" : "69"
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#hasWhereDataProvenance",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "range" : "73",
-    "label" : {
-      "IRI-based" : "hasWhereDataProvenance",
-      "undefined" : "hasWhereDataProvenance"
-    },
-    "superproperty" : [ "24", "37" ],
-    "domain" : "3",
-    "comment" : {
-      "undefined" : "This property links a result of a database query with the where data provenance information.\nThe where provenance is expected to be a node of type :DatabaseLocation containing the provenance information in the form of a string linked by the prov:value data property."
-    },
-    "attributes" : [ "object", "someValues" ],
-    "id" : "72"
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#hasHowDataProvenance",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "range" : "29",
-    "label" : {
-      "IRI-based" : "hasHowDataProvenance",
-      "undefined" : "hasHowDataProvenance"
-    },
-    "superproperty" : [ "24" ],
-    "domain" : "3",
-    "comment" : {
-      "undefined" : "This property links a result of a database query with the how data provenance information.\nThe how provenance is expected to be a node of type :ProvenancePolynomial containing the provenance information in the form of a string linked by the prov:value data property."
-    },
-    "attributes" : [ "object", "someValues" ],
-    "id" : "74"
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#hasWhyDataProvenance",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "range" : "23",
+    "iri" : "https://www.w3id.org/dwprov#hasWhyDataProvenance",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "range" : "30",
     "label" : {
       "IRI-based" : "hasWhyDataProvenance",
       "undefined" : "hasWhyDataProvenance"
     },
-    "superproperty" : [ "24" ],
+    "superproperty" : [ "34" ],
     "domain" : "3",
     "comment" : {
       "undefined" : "This property links a result of a database query with the why data provenance information.\nThe why provenance is expected to be a node of type :WitnessBase containing the provenance information in the form of a string linked by the prov:value data property."
     },
-    "attributes" : [ "object", "someValues" ],
-    "id" : "75"
+    "attributes" : [ "someValues", "object" ],
+    "id" : "77"
   }, {
     "range" : "5",
-    "domain" : "27",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "76"
+    "domain" : "25",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "78"
   }, {
     "iri" : "http://www.w3.org/ns/prov#hadPrimarySource",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -3565,12 +3578,12 @@
       "qualifiedForm" : [ {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#qualifiedPrimarySource",
+        "value" : "http://www.w3.org/ns/prov#PrimarySource",
         "type" : "iri"
       }, {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#PrimarySource",
+        "value" : "http://www.w3.org/ns/prov#qualifiedPrimarySource",
         "type" : "iri"
       } ]
     },
@@ -3578,36 +3591,36 @@
       "IRI-based" : "hadPrimarySource",
       "undefined" : "hadPrimarySource"
     },
-    "superproperty" : [ "54" ],
+    "superproperty" : [ "52" ],
     "domain" : "5",
-    "attributes" : [ "external", "object" ],
-    "id" : "77"
-  }, {
-    "range" : "5",
-    "domain" : "29",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "78"
-  }, {
-    "range" : "5",
-    "domain" : "28",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "79"
+  }, {
+    "range" : "5",
+    "domain" : "4",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "80"
+  }, {
+    "range" : "5",
+    "domain" : "26",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "81"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedAttribution",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "59",
+    "range" : "60",
     "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Attribution",
-        "type" : "iri"
-      } ],
       "inverse" : [ {
         "identifier" : "inverse",
         "language" : "undefined",
         "value" : "qualifiedAttributionOf",
         "type" : "label"
+      } ],
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#Attribution",
+        "type" : "iri"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -3638,32 +3651,32 @@
       "IRI-based" : "qualifiedAttribution",
       "undefined" : "qualifiedAttribution"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "5",
     "comment" : {
       "en" : "If this Entity prov:wasAttributedTo Agent :ag, then it can qualify how it was influenced using prov:qualifiedAttribution [ a prov:Attribution;  prov:agent :ag; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "80"
+    "attributes" : [ "object", "external" ],
+    "id" : "82"
   }, {
     "iri" : "http://www.w3.org/ns/prov#value",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "82",
+    "range" : "84",
     "annotations" : {
       "editorialNote" : [ {
         "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
         "language" : "undefined",
         "value" : "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
         "type" : "label"
       }, {
         "identifier" : "editorialNote",
@@ -3738,25 +3751,25 @@
       "undefined" : "value"
     },
     "domain" : "5",
-    "attributes" : [ "external", "datatype" ],
-    "id" : "81"
+    "attributes" : [ "datatype", "external" ],
+    "id" : "83"
   }, {
     "iri" : "http://www.w3.org/ns/prov#influenced",
-    "inverse" : "9",
+    "inverse" : "10",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "51",
+    "range" : "49",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "wasInfluencedBy",
-        "type" : "label"
-      } ],
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
         "language" : "undefined",
         "value" : "http://www.w3.org/ns/prov#Influence",
         "type" : "iri"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "wasInfluencedBy",
+        "type" : "label"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -3781,21 +3794,21 @@
       "IRI-based" : "influenced",
       "undefined" : "influenced"
     },
-    "domain" : "50",
-    "subproperty" : [ "84", "85" ],
-    "attributes" : [ "external", "object" ],
-    "id" : "83"
+    "domain" : "48",
+    "subproperty" : [ "86", "87" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "85"
   }, {
     "iri" : "http://www.w3.org/ns/prov#invalidated",
-    "inverse" : "86",
+    "inverse" : "88",
     "baseIri" : "http://www.w3.org/ns/prov",
     "range" : "5",
     "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
+      "inverse" : [ {
+        "identifier" : "inverse",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Invalidation",
-        "type" : "iri"
+        "value" : "wasInvalidatedBy",
+        "type" : "label"
       } ],
       "editorialNote" : [ {
         "identifier" : "editorialNote",
@@ -3803,11 +3816,11 @@
         "value" : "prov:invalidated is one of few inverse property defined, to allow Activity-oriented assertions in addition to Entity-oriented assertions.",
         "type" : "label"
       } ],
-      "inverse" : [ {
-        "identifier" : "inverse",
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
         "language" : "undefined",
-        "value" : "wasInvalidatedBy",
-        "type" : "label"
+        "value" : "http://www.w3.org/ns/prov#Invalidation",
+        "type" : "iri"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -3832,106 +3845,76 @@
       "IRI-based" : "invalidated",
       "undefined" : "invalidated"
     },
-    "superproperty" : [ "83" ],
+    "superproperty" : [ "85" ],
     "domain" : "1",
-    "attributes" : [ "external", "object" ],
-    "id" : "85"
-  }, {
-    "iri" : "https://www.w3id.org/DWprov#hasHowDataProvenance",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "range" : "29",
-    "label" : {
-      "IRI-based" : "hasHowDataProvenance",
-      "undefined" : "hasHowDataProvenance"
-    },
-    "superproperty" : [ "24" ],
-    "domain" : "88",
-    "comment" : {
-      "undefined" : "This property links a result of a database query with the how data provenance information.\nThe how provenance is expected to be a node of type :ProvenancePolynomial containing the provenance information in the form of a string linked by the prov:value data property."
-    },
-    "attributes" : [ "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "87"
   }, {
-    "iri" : "https://www.w3id.org/DWprov#hasWhereDataProvenance",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "range" : "73",
-    "label" : {
-      "IRI-based" : "hasWhereDataProvenance",
-      "undefined" : "hasWhereDataProvenance"
-    },
-    "superproperty" : [ "24", "37" ],
-    "domain" : "89",
-    "comment" : {
-      "undefined" : "This property links a result of a database query with the where data provenance information.\nThe where provenance is expected to be a node of type :DatabaseLocation containing the provenance information in the form of a string linked by the prov:value data property."
-    },
-    "attributes" : [ "object" ],
-    "id" : "47"
+    "range" : "20",
+    "domain" : "22",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "89"
   }, {
-    "range" : "19",
-    "domain" : "21",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "11",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "90"
   }, {
-    "range" : "10",
-    "domain" : "15",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "20",
+    "domain" : "14",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "91"
   }, {
-    "range" : "19",
+    "range" : "20",
     "domain" : "13",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "92"
   }, {
-    "range" : "19",
-    "domain" : "12",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "11",
+    "domain" : "13",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "93"
   }, {
-    "range" : "10",
+    "range" : "11",
     "domain" : "12",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "94"
   }, {
-    "range" : "10",
-    "domain" : "11",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "11",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "95"
   }, {
-    "range" : "10",
+    "range" : "11",
     "domain" : "14",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "96"
-  }, {
-    "range" : "10",
-    "domain" : "13",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "97"
   }, {
     "range" : "1",
     "domain" : "3",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "98"
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "97"
   }, {
     "range" : "1",
     "domain" : "2",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "99"
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "98"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedDelegation",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "60",
+    "range" : "61",
     "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Delegation",
-        "type" : "iri"
-      } ],
       "inverse" : [ {
         "identifier" : "inverse",
         "language" : "undefined",
         "value" : "qualifiedDelegationOf",
         "type" : "label"
+      } ],
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#Delegation",
+        "type" : "iri"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -3962,23 +3945,23 @@
       "IRI-based" : "qualifiedDelegation",
       "undefined" : "qualifiedDelegation"
     },
-    "superproperty" : [ "7" ],
-    "domain" : "40",
+    "superproperty" : [ "8" ],
+    "domain" : "38",
     "comment" : {
       "en" : "If this Agent prov:actedOnBehalfOf Agent :ag, then it can qualify how with prov:qualifiedResponsibility [ a prov:Responsibility;  prov:agent :ag; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "103"
+    "attributes" : [ "object", "external" ],
+    "id" : "102"
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#topDataProperty",
     "baseIri" : "http://www.w3.org/2002/07/owl",
-    "range" : "106",
+    "range" : "105",
     "label" : {
       "IRI-based" : "topDataProperty"
     },
-    "domain" : "36",
-    "attributes" : [ "external", "datatype" ],
-    "id" : "105"
+    "domain" : "0",
+    "attributes" : [ "datatype", "external" ],
+    "id" : "104"
   }, {
     "iri" : "http://www.w3.org/ns/prov#influencer",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -4025,29 +4008,29 @@
       "IRI-based" : "influencer",
       "undefined" : "influencer"
     },
-    "domain" : "20",
+    "domain" : "21",
     "subproperty" : [ "109", "110", "111" ],
     "comment" : {
       "en" : "Subproperties of prov:influencer are used to cite the object of an unqualified PROV-O triple whose predicate is a subproperty of prov:wasInfluencedBy (e.g. prov:used, prov:wasGeneratedBy). prov:influencer is used much like rdf:object is used."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "107"
   }, {
     "iri" : "http://www.w3.org/ns/prov#hadGeneration",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "12",
+    "range" : "13",
     "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Generation",
-        "type" : "iri"
-      } ],
       "inverse" : [ {
         "identifier" : "inverse",
         "language" : "undefined",
         "value" : "generatedAsDerivation",
         "type" : "label"
+      } ],
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#Generation",
+        "type" : "iri"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -4072,16 +4055,16 @@
       "IRI-based" : "hadGeneration",
       "undefined" : "hadGeneration"
     },
-    "domain" : "6",
+    "domain" : "7",
     "comment" : {
       "en" : "The _optional_ Generation involved in an Entity's Derivation."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "112"
   }, {
     "iri" : "http://www.w3.org/ns/prov#startedAtTime",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "33",
+    "range" : "31",
     "annotations" : {
       "editorialNote" : [ {
         "identifier" : "editorialNote",
@@ -4127,27 +4110,27 @@
     "comment" : {
       "en" : "The time at which an activity started. See also prov:endedAtTime."
     },
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "114"
   }, {
-    "range" : "6",
-    "domain" : "100",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "7",
+    "domain" : "99",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "115"
   }, {
-    "range" : "46",
-    "domain" : "73",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "44",
+    "domain" : "64",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "116"
   }, {
-    "range" : "6",
-    "domain" : "102",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "7",
+    "domain" : "101",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "117"
   }, {
-    "range" : "6",
-    "domain" : "101",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "7",
+    "domain" : "100",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "118"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasDerivedFrom",
@@ -4187,12 +4170,12 @@
       "qualifiedForm" : [ {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#qualifiedDerivation",
+        "value" : "http://www.w3.org/ns/prov#Derivation",
         "type" : "iri"
       }, {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Derivation",
+        "value" : "http://www.w3.org/ns/prov#qualifiedDerivation",
         "type" : "iri"
       } ]
     },
@@ -4200,75 +4183,14 @@
       "IRI-based" : "wasDerivedFrom",
       "undefined" : "wasDerivedFrom"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "5",
-    "subproperty" : [ "77", "53", "119" ],
+    "subproperty" : [ "79", "51", "119" ],
     "comment" : {
       "en" : "The more specific subproperties of prov:wasDerivedFrom (i.e., prov:wasQuotedFrom, prov:wasRevisionOf, prov:hadPrimarySource) should be used when applicable."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "54"
-  }, {
-    "iri" : "http://www.w3.org/ns/prov#atTime",
-    "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "41",
-    "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#InstantaneousEvent",
-        "type" : "iri"
-      } ],
-      "component" : [ {
-        "identifier" : "component",
-        "language" : "undefined",
-        "value" : "entities-activities",
-        "type" : "label"
-      } ],
-      "isDefinedBy" : [ {
-        "identifier" : "isDefinedBy",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov-o#",
-        "type" : "iri"
-      } ],
-      "unqualifiedForm" : [ {
-        "identifier" : "unqualifiedForm",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#endedAtTime",
-        "type" : "iri"
-      }, {
-        "identifier" : "unqualifiedForm",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#generatedAtTime",
-        "type" : "iri"
-      }, {
-        "identifier" : "unqualifiedForm",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#invalidatedAtTime",
-        "type" : "iri"
-      }, {
-        "identifier" : "unqualifiedForm",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#startedAtTime",
-        "type" : "iri"
-      } ],
-      "category" : [ {
-        "identifier" : "category",
-        "language" : "undefined",
-        "value" : "qualified",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "atTime",
-      "undefined" : "atTime"
-    },
-    "domain" : "10",
-    "comment" : {
-      "en" : "The time at which an InstantaneousEvent occurred, in the form of xsd:dateTime."
-    },
-    "attributes" : [ "external", "datatype" ],
-    "id" : "120"
+    "attributes" : [ "object", "external" ],
+    "id" : "52"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasQuotedFrom",
     "baseIri" : "http://www.w3.org/ns/prov",
@@ -4301,12 +4223,12 @@
       "qualifiedForm" : [ {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Quotation",
+        "value" : "http://www.w3.org/ns/prov#qualifiedQuotation",
         "type" : "iri"
       }, {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#qualifiedQuotation",
+        "value" : "http://www.w3.org/ns/prov#Quotation",
         "type" : "iri"
       } ]
     },
@@ -4314,17 +4236,78 @@
       "IRI-based" : "wasQuotedFrom",
       "undefined" : "wasQuotedFrom"
     },
-    "superproperty" : [ "54" ],
+    "superproperty" : [ "52" ],
     "domain" : "5",
     "comment" : {
       "en" : "An entity is derived from an original entity by copying, or 'quoting', some or all of it."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "119"
   }, {
-    "range" : "31",
-    "domain" : "68",
-    "attributes" : [ "anonymous", "object" ],
+    "iri" : "http://www.w3.org/ns/prov#atTime",
+    "baseIri" : "http://www.w3.org/ns/prov",
+    "range" : "39",
+    "annotations" : {
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#InstantaneousEvent",
+        "type" : "iri"
+      } ],
+      "component" : [ {
+        "identifier" : "component",
+        "language" : "undefined",
+        "value" : "entities-activities",
+        "type" : "label"
+      } ],
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov-o#",
+        "type" : "iri"
+      } ],
+      "unqualifiedForm" : [ {
+        "identifier" : "unqualifiedForm",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#invalidatedAtTime",
+        "type" : "iri"
+      }, {
+        "identifier" : "unqualifiedForm",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#startedAtTime",
+        "type" : "iri"
+      }, {
+        "identifier" : "unqualifiedForm",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#endedAtTime",
+        "type" : "iri"
+      }, {
+        "identifier" : "unqualifiedForm",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#generatedAtTime",
+        "type" : "iri"
+      } ],
+      "category" : [ {
+        "identifier" : "category",
+        "language" : "undefined",
+        "value" : "qualified",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "atTime",
+      "undefined" : "atTime"
+    },
+    "domain" : "11",
+    "comment" : {
+      "en" : "The time at which an InstantaneousEvent occurred, in the form of xsd:dateTime."
+    },
+    "attributes" : [ "datatype", "external" ],
+    "id" : "120"
+  }, {
+    "range" : "28",
+    "domain" : "71",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "121"
   }, {
     "iri" : "http://www.w3.org/ns/prov#used",
@@ -4371,17 +4354,17 @@
       "IRI-based" : "used",
       "undefined" : "used"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "1",
     "comment" : {
       "en" : "A prov:Entity that was used by this prov:Activity. For example, :baking prov:used :spoon, :egg, :oven ."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "122"
   }, {
     "iri" : "http://www.w3.org/ns/prov#hadUsage",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "11",
+    "range" : "12",
     "annotations" : {
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
@@ -4418,11 +4401,11 @@
       "IRI-based" : "hadUsage",
       "undefined" : "hadUsage"
     },
-    "domain" : "6",
+    "domain" : "7",
     "comment" : {
       "en" : "The _optional_ Usage involved in an Entity's Derivation."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "123"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasInvalidatedBy",
@@ -4469,14 +4452,14 @@
       "IRI-based" : "wasInvalidatedBy",
       "undefined" : "wasInvalidatedBy"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "5",
-    "attributes" : [ "external", "object" ],
-    "id" : "86"
+    "attributes" : [ "object", "external" ],
+    "id" : "88"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedStart",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "15",
+    "range" : "16",
     "annotations" : {
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
@@ -4519,17 +4502,17 @@
       "IRI-based" : "qualifiedStart",
       "undefined" : "qualifiedStart"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "1",
     "comment" : {
       "en" : "If this Activity prov:wasStartedBy Entity :e1, then it can qualify how it was started using prov:qualifiedStart [ a prov:Start;  prov:entity :e1; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "124"
   }, {
     "iri" : "http://www.w3.org/ns/prov#agent",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "40",
+    "range" : "38",
     "annotations" : {
       "editorialNote" : [ {
         "identifier" : "editorialNote",
@@ -4567,25 +4550,25 @@
       "undefined" : "agent"
     },
     "superproperty" : [ "107" ],
-    "domain" : "55",
-    "attributes" : [ "external", "object" ],
+    "domain" : "53",
+    "attributes" : [ "object", "external" ],
     "id" : "109"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedQuotation",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "100",
+    "range" : "99",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "qualifiedQuotationOf",
-        "type" : "label"
-      } ],
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
         "language" : "undefined",
         "value" : "http://www.w3.org/ns/prov#Quotation",
         "type" : "iri"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "qualifiedQuotationOf",
+        "type" : "label"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -4616,35 +4599,22 @@
       "IRI-based" : "qualifiedQuotation",
       "undefined" : "qualifiedQuotation"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "5",
     "comment" : {
       "en" : "If this Entity prov:wasQuotedFrom Entity :e, then it can qualify how using prov:qualifiedQuotation [ a prov:Quotation;  prov:entity :e; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "125"
   }, {
-    "iri" : "https://www.w3id.org/DWprov#hasProvenance",
-    "baseIri" : "https://www.w3id.org/DWprov",
-    "range" : "113",
-    "label" : {
-      "IRI-based" : "hasProvenance",
-      "undefined" : "hasProvenance"
-    },
-    "superproperty" : [ "35" ],
-    "domain" : "3",
-    "subproperty" : [ "87", "47", "22" ],
-    "attributes" : [ "object" ],
-    "id" : "24"
-  }, {
-    "range" : "40",
-    "domain" : "71",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "38",
+    "domain" : "74",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "126"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedAssociation",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "49",
+    "range" : "47",
     "annotations" : {
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
@@ -4687,32 +4657,32 @@
       "IRI-based" : "qualifiedAssociation",
       "undefined" : "qualifiedAssociation"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "1",
     "comment" : {
       "en" : "If this Activity prov:wasAssociatedWith Agent :ag, then it can qualify the Association using prov:qualifiedAssociation [ a prov:Association;  prov:agent :ag; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "127"
   }, {
-    "range" : "40",
-    "domain" : "70",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "38",
+    "domain" : "73",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "128"
   }, {
-    "range" : "56",
-    "domain" : "14",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "54",
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "129"
   }, {
-    "range" : "56",
-    "domain" : "6",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "54",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "130"
   }, {
     "iri" : "http://www.w3.org/ns/prov#hadPlan",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "32",
+    "range" : "29",
     "annotations" : {
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
@@ -4749,36 +4719,36 @@
       "IRI-based" : "hadPlan",
       "undefined" : "hadPlan"
     },
-    "domain" : "49",
+    "domain" : "47",
     "comment" : {
       "en" : "The _optional_ Plan adopted by an Agent in Association with some Activity. Plan specifications are out of the scope of this specification."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "131"
   }, {
-    "range" : "40",
-    "domain" : "52",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "38",
+    "domain" : "50",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "132"
   }, {
-    "range" : "56",
-    "domain" : "15",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "54",
+    "domain" : "16",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "133"
   }, {
-    "range" : "55",
-    "domain" : "49",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "53",
+    "domain" : "47",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "134"
   }, {
-    "range" : "55",
-    "domain" : "59",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "53",
+    "domain" : "60",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "135"
   }, {
-    "range" : "56",
-    "domain" : "11",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "54",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "137"
   }, {
     "iri" : "http://www.w3.org/ns/prov#alternateOf",
@@ -4827,17 +4797,17 @@
         "value" : "http://www.w3.org/TR/2013/REC-prov-constraints-20130430/#prov-dm-constraints-fig",
         "type" : "label"
       } ],
-      "seeAlso" : [ {
-        "identifier" : "seeAlso",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#specializationOf",
-        "type" : "iri"
-      } ],
       "n" : [ {
         "identifier" : "n",
         "language" : "undefined",
         "value" : "http://www.w3.org/TR/2013/REC-prov-n-20130430/#expression-alternate",
         "type" : "label"
+      } ],
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#specializationOf",
+        "type" : "iri"
       } ]
     },
     "label" : {
@@ -4845,30 +4815,30 @@
       "undefined" : "alternateOf"
     },
     "domain" : "5",
-    "subproperty" : [ "16" ],
-    "attributes" : [ "external", "object" ],
-    "id" : "18"
+    "subproperty" : [ "17" ],
+    "attributes" : [ "object", "external" ],
+    "id" : "19"
   }, {
-    "range" : "55",
-    "domain" : "60",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "53",
+    "domain" : "61",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "138"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedUsage",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "11",
+    "range" : "12",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "qualifiedUsingActivity",
-        "type" : "label"
-      } ],
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
         "language" : "undefined",
         "value" : "http://www.w3.org/ns/prov#Usage",
         "type" : "iri"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "qualifiedUsingActivity",
+        "type" : "label"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -4899,17 +4869,32 @@
       "IRI-based" : "qualifiedUsage",
       "undefined" : "qualifiedUsage"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "1",
     "comment" : {
       "en" : "If this Activity prov:used Entity :e, then it can qualify how it used it using prov:qualifiedUsage [ a prov:Usage; prov:entity :e; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "139"
+  }, {
+    "iri" : "https://www.w3id.org/dwprov#hasWhyDataProvenance",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "range" : "30",
+    "label" : {
+      "IRI-based" : "hasWhyDataProvenance",
+      "undefined" : "hasWhyDataProvenance"
+    },
+    "superproperty" : [ "34" ],
+    "domain" : "113",
+    "comment" : {
+      "undefined" : "This property links a result of a database query with the why data provenance information.\nThe why provenance is expected to be a node of type :WitnessBase containing the provenance information in the form of a string linked by the prov:value data property."
+    },
+    "attributes" : [ "object" ],
+    "id" : "57"
   }, {
     "iri" : "http://www.w3.org/ns/prov#invalidatedAtTime",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "42",
+    "range" : "40",
     "annotations" : {
       "editorialNote" : [ {
         "identifier" : "editorialNote",
@@ -4955,7 +4940,7 @@
     "comment" : {
       "en" : "The time at which an entity was invalidated (i.e., no longer usable)."
     },
-    "attributes" : [ "external", "datatype" ],
+    "attributes" : [ "datatype", "external" ],
     "id" : "140"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasInformedBy",
@@ -5002,29 +4987,29 @@
       "IRI-based" : "wasInformedBy",
       "undefined" : "wasInformedBy"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "1",
     "comment" : {
       "en" : "An activity a2 is dependent on or informed by another activity a1, by way of some unspecified entity that is generated by a1 and used by a2."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "141"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedGeneration",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "12",
+    "range" : "13",
     "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Generation",
-        "type" : "iri"
-      } ],
       "inverse" : [ {
         "identifier" : "inverse",
         "language" : "undefined",
         "value" : "qualifiedGenerationOf",
         "type" : "label"
+      } ],
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#Generation",
+        "type" : "iri"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -5055,12 +5040,12 @@
       "IRI-based" : "qualifiedGeneration",
       "undefined" : "qualifiedGeneration"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "5",
     "comment" : {
       "en" : "If this Activity prov:generated Entity :e, then it can qualify how it performed the Generation using prov:qualifiedGeneration [ a prov:Generation;  prov:entity :e; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "142"
   }, {
     "iri" : "http://www.w3.org/ns/prov#generated",
@@ -5109,24 +5094,24 @@
       "IRI-based" : "generated",
       "undefined" : "generated"
     },
-    "superproperty" : [ "83" ],
+    "superproperty" : [ "85" ],
     "domain" : "1",
-    "attributes" : [ "external", "object" ],
-    "id" : "84"
+    "attributes" : [ "object", "external" ],
+    "id" : "86"
   }, {
-    "range" : "20",
-    "domain" : "56",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "21",
+    "domain" : "54",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "144"
   }, {
-    "range" : "20",
-    "domain" : "55",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "21",
+    "domain" : "53",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "145"
   }, {
     "iri" : "http://www.w3.org/ns/prov#actedOnBehalfOf",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "40",
+    "range" : "38",
     "annotations" : {
       "inverse" : [ {
         "identifier" : "inverse",
@@ -5155,12 +5140,12 @@
       "qualifiedForm" : [ {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#qualifiedDelegation",
+        "value" : "http://www.w3.org/ns/prov#Delegation",
         "type" : "iri"
       }, {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Delegation",
+        "value" : "http://www.w3.org/ns/prov#qualifiedDelegation",
         "type" : "iri"
       } ]
     },
@@ -5168,37 +5153,37 @@
       "IRI-based" : "actedOnBehalfOf",
       "undefined" : "actedOnBehalfOf"
     },
-    "superproperty" : [ "9" ],
-    "domain" : "40",
+    "superproperty" : [ "10" ],
+    "domain" : "38",
     "comment" : {
       "en" : "An object property to express the accountability of an agent towards another agent. The subordinate agent acted on behalf of the responsible agent in an actual activity. "
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "146"
   }, {
-    "range" : "20",
-    "domain" : "19",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "21",
+    "domain" : "20",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "147"
   }, {
     "range" : "5",
-    "domain" : "31",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "28",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "148"
   }, {
     "range" : "5",
-    "domain" : "30",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "149"
   }, {
     "range" : "5",
-    "domain" : "23",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "30",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "150"
   }, {
     "range" : "5",
-    "domain" : "32",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "29",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "151"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasGeneratedBy",
@@ -5245,25 +5230,25 @@
       "IRI-based" : "wasGeneratedBy",
       "undefined" : "wasGeneratedBy"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "5",
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "143"
   }, {
     "iri" : "http://www.w3.org/ns/prov#entity",
     "baseIri" : "http://www.w3.org/ns/prov",
     "range" : "5",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "entityOfInfluence",
-        "type" : "label"
-      } ],
       "editorialNote" : [ {
         "identifier" : "editorialNote",
         "language" : "en",
         "value" : "This property behaves in spirit like rdf:object; it references the object of a prov:wasInfluencedBy triple.",
+        "type" : "label"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "entityOfInfluence",
         "type" : "label"
       } ],
       "isDefinedBy" : [ {
@@ -5290,18 +5275,18 @@
       "undefined" : "entity"
     },
     "superproperty" : [ "107" ],
-    "domain" : "56",
-    "attributes" : [ "external", "object" ],
+    "domain" : "54",
+    "attributes" : [ "object", "external" ],
     "id" : "110"
   }, {
-    "range" : "10",
-    "domain" : "40",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "11",
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "152"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasInfluencedBy",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "50",
+    "range" : "48",
     "annotations" : {
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
@@ -5309,16 +5294,16 @@
         "value" : "http://www.w3.org/ns/prov#Influence",
         "type" : "iri"
       } ],
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "influenced",
-        "type" : "label"
-      } ],
       "editorialNote" : [ {
         "identifier" : "editorialNote",
         "language" : "en",
         "value" : "The sub-properties of prov:wasInfluencedBy can be elaborated in more detail using the Qualification Pattern. For example, the binary relation :baking prov:used :spoon can be qualified by asserting :baking prov:qualifiedUsage [ a prov:Usage; prov:entity :spoon; prov:atLocation :kitchen ] .\n\nSubproperties of prov:wasInfluencedBy may also be asserted directly without being qualified.\n\nprov:wasInfluencedBy should not be used without also using one of its subproperties. \n",
+        "type" : "label"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "influenced",
         "type" : "label"
       } ],
       "component" : [ {
@@ -5342,12 +5327,12 @@
       "qualifiedForm" : [ {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Influence",
+        "value" : "http://www.w3.org/ns/prov#qualifiedInfluence",
         "type" : "iri"
       }, {
         "identifier" : "qualifiedForm",
         "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#qualifiedInfluence",
+        "value" : "http://www.w3.org/ns/prov#Influence",
         "type" : "iri"
       } ]
     },
@@ -5355,28 +5340,28 @@
       "IRI-based" : "wasInfluencedBy",
       "undefined" : "wasInfluencedBy"
     },
-    "domain" : "51",
-    "subproperty" : [ "58", "143", "54", "153", "122", "39", "8", "146", "141", "86", "154" ],
+    "domain" : "49",
+    "subproperty" : [ "59", "143", "52", "153", "122", "37", "9", "146", "141", "88", "154" ],
     "comment" : {
       "en" : "Because prov:wasInfluencedBy is a broad relation, its more specific subproperties (e.g. prov:wasInformedBy, prov:actedOnBehalfOf, prov:wasEndedBy, etc.) should be used when applicable.",
       "undefined" : "This property has multiple RDFS domains to suit multiple OWL Profiles. See <a href=\"#owl-profile\">PROV-O OWL Profile</a>."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "9"
+    "attributes" : [ "object", "external" ],
+    "id" : "10"
   }, {
-    "range" : "10",
+    "range" : "11",
     "domain" : "5",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "155"
   }, {
     "iri" : "http://schema.org/hasPart",
     "baseIri" : "http://schema.org",
-    "range" : "28",
+    "range" : "4",
     "label" : {
       "IRI-based" : "hasPart"
     },
-    "domain" : "30",
-    "attributes" : [ "external", "object", "someValues" ],
+    "domain" : "25",
+    "attributes" : [ "someValues", "object", "external" ],
     "id" : "156"
   }, {
     "iri" : "http://www.w3.org/ns/prov#value",
@@ -5385,18 +5370,18 @@
     "annotations" : {
       "editorialNote" : [ {
         "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
-        "language" : "en",
-        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
-        "type" : "label"
-      }, {
-        "identifier" : "editorialNote",
         "language" : "undefined",
         "value" : "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
+        "type" : "label"
+      }, {
+        "identifier" : "editorialNote",
+        "language" : "en",
+        "value" : "This property serves the same purpose as rdf:value, but has been reintroduced to avoid some of the definitional ambiguity in the RDF specification (specifically, 'may be used in describing structured values').",
         "type" : "label"
       }, {
         "identifier" : "editorialNote",
@@ -5470,29 +5455,44 @@
       "IRI-based" : "value",
       "undefined" : "value"
     },
-    "domain" : "73",
-    "attributes" : [ "external", "someValues", "datatype" ],
+    "domain" : "64",
+    "attributes" : [ "someValues", "datatype", "external" ],
     "id" : "157"
   }, {
-    "range" : "29",
-    "domain" : "73",
-    "attributes" : [ "anonymous", "object" ],
+    "iri" : "https://www.w3id.org/dwprov#hasHowDataProvenance",
+    "baseIri" : "https://www.w3id.org/dwprov",
+    "range" : "27",
+    "label" : {
+      "IRI-based" : "hasHowDataProvenance",
+      "undefined" : "hasHowDataProvenance"
+    },
+    "superproperty" : [ "34" ],
+    "domain" : "106",
+    "comment" : {
+      "undefined" : "This property links a result of a database query with the how data provenance information.\nThe how provenance is expected to be a node of type :ProvenancePolynomial containing the provenance information in the form of a string linked by the prov:value data property."
+    },
+    "attributes" : [ "object" ],
+    "id" : "58"
+  }, {
+    "range" : "27",
+    "domain" : "64",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "159"
   }, {
     "iri" : "http://www.w3.org/ns/prov#activity",
     "baseIri" : "http://www.w3.org/ns/prov",
     "range" : "1",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "activityOfInfluence",
-        "type" : "label"
-      } ],
       "editorialNote" : [ {
         "identifier" : "editorialNote",
         "language" : "en",
         "value" : "This property behaves in spirit like rdf:object; it references the object of a prov:wasInfluencedBy triple.",
+        "type" : "label"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "activityOfInfluence",
         "type" : "label"
       } ],
       "isDefinedBy" : [ {
@@ -5519,30 +5519,30 @@
       "undefined" : "activity"
     },
     "superproperty" : [ "107" ],
-    "domain" : "19",
-    "attributes" : [ "external", "object" ],
+    "domain" : "20",
+    "attributes" : [ "object", "external" ],
     "id" : "111"
   }, {
-    "range" : "23",
-    "domain" : "73",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "30",
+    "domain" : "64",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "160"
   }, {
     "iri" : "http://www.w3.org/ns/prov#hadMember",
     "baseIri" : "http://www.w3.org/ns/prov",
     "range" : "5",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "wasMemberOf",
-        "type" : "label"
-      } ],
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
         "language" : "undefined",
         "value" : "http://www.w3.org/ns/prov#Collection",
         "type" : "iri"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "wasMemberOf",
+        "type" : "label"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -5567,29 +5567,29 @@
       "IRI-based" : "hadMember",
       "undefined" : "hadMember"
     },
-    "superproperty" : [ "9" ],
-    "domain" : "31",
-    "attributes" : [ "external", "object" ],
+    "superproperty" : [ "10" ],
+    "domain" : "28",
+    "attributes" : [ "object", "external" ],
     "id" : "154"
   }, {
-    "range" : "23",
-    "domain" : "29",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "30",
+    "domain" : "27",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "161"
   }, {
     "range" : "5",
     "domain" : "1",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "162"
   }, {
-    "range" : "56",
-    "domain" : "19",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "54",
+    "domain" : "20",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "163"
   }, {
     "iri" : "http://www.w3.org/ns/prov#wasAttributedTo",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "40",
+    "range" : "38",
     "annotations" : {
       "inverse" : [ {
         "identifier" : "inverse",
@@ -5637,29 +5637,29 @@
       "IRI-based" : "wasAttributedTo",
       "undefined" : "wasAttributedTo"
     },
-    "superproperty" : [ "9" ],
+    "superproperty" : [ "10" ],
     "domain" : "5",
     "comment" : {
       "en" : "Attribution is the ascribing of an entity to an agent."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "153"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedRevision",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "102",
+    "range" : "101",
     "annotations" : {
-      "inverse" : [ {
-        "identifier" : "inverse",
-        "language" : "undefined",
-        "value" : "revisedEntity",
-        "type" : "label"
-      } ],
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
         "language" : "undefined",
         "value" : "http://www.w3.org/ns/prov#Revision",
         "type" : "iri"
+      } ],
+      "inverse" : [ {
+        "identifier" : "inverse",
+        "language" : "undefined",
+        "value" : "revisedEntity",
+        "type" : "label"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -5690,17 +5690,17 @@
       "IRI-based" : "qualifiedRevision",
       "undefined" : "qualifiedRevision"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "5",
     "comment" : {
       "en" : "If this Entity prov:wasRevisionOf Entity :e, then it can qualify how it was revised using prov:qualifiedRevision [ a prov:Revision;  prov:entity :e; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "164"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedPrimarySource",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "101",
+    "range" : "100",
     "annotations" : {
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
@@ -5743,29 +5743,29 @@
       "IRI-based" : "qualifiedPrimarySource",
       "undefined" : "qualifiedPrimarySource"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "5",
     "comment" : {
       "en" : "If this Entity prov:hadPrimarySource Entity :e, then it can qualify how using prov:qualifiedPrimarySource [ a prov:PrimarySource; prov:entity :e; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "165"
   }, {
     "iri" : "http://www.w3.org/ns/prov#hadRole",
     "baseIri" : "http://www.w3.org/ns/prov",
     "range" : "136",
     "annotations" : {
-      "sharesDefinitionWith" : [ {
-        "identifier" : "sharesDefinitionWith",
-        "language" : "undefined",
-        "value" : "http://www.w3.org/ns/prov#Role",
-        "type" : "iri"
-      } ],
       "inverse" : [ {
         "identifier" : "inverse",
         "language" : "undefined",
         "value" : "wasRoleIn",
         "type" : "label"
+      } ],
+      "sharesDefinitionWith" : [ {
+        "identifier" : "sharesDefinitionWith",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/ns/prov#Role",
+        "type" : "iri"
       } ],
       "component" : [ {
         "identifier" : "component",
@@ -5796,17 +5796,17 @@
       "IRI-based" : "hadRole",
       "undefined" : "hadRole"
     },
-    "domain" : "104",
+    "domain" : "103",
     "comment" : {
       "en" : "The _optional_ Role that an Entity assumed in the context of an Activity. For example, :baking prov:used :spoon; prov:qualified [ a prov:Usage; prov:entity :spoon; prov:hadRole roles:mixing_implement ].",
       "undefined" : "This property has multiple RDFS domains to suit multiple OWL Profiles. See <a href=\"#owl-profile\">PROV-O OWL Profile</a>."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "166"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedInvalidation",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "13",
+    "range" : "14",
     "annotations" : {
       "inverse" : [ {
         "identifier" : "inverse",
@@ -5849,17 +5849,17 @@
       "IRI-based" : "qualifiedInvalidation",
       "undefined" : "qualifiedInvalidation"
     },
-    "superproperty" : [ "7" ],
+    "superproperty" : [ "8" ],
     "domain" : "5",
     "comment" : {
       "en" : "If this Entity prov:wasInvalidatedBy Activity :a, then it can qualify how it was invalidated using prov:qualifiedInvalidation [ a prov:Invalidation;  prov:activity :a; :foo :bar ]."
     },
-    "attributes" : [ "external", "object" ],
+    "attributes" : [ "object", "external" ],
     "id" : "167"
   }, {
     "iri" : "http://www.w3.org/ns/prov#qualifiedInfluence",
     "baseIri" : "http://www.w3.org/ns/prov",
-    "range" : "20",
+    "range" : "21",
     "annotations" : {
       "sharesDefinitionWith" : [ {
         "identifier" : "sharesDefinitionWith",
@@ -5902,12 +5902,12 @@
       "IRI-based" : "qualifiedInfluence",
       "undefined" : "qualifiedInfluence"
     },
-    "domain" : "44",
-    "subproperty" : [ "80", "4", "139", "167", "103", "124", "125", "142", "61", "34", "127", "164", "165" ],
+    "domain" : "42",
+    "subproperty" : [ "82", "6", "139", "167", "102", "124", "125", "142", "62", "32", "127", "164", "165" ],
     "comment" : {
       "en" : "Because prov:qualifiedInfluence is a broad relation, the more specific relations (qualifiedCommunication, qualifiedDelegation, qualifiedEnd, etc.) should be used when applicable."
     },
-    "attributes" : [ "external", "object" ],
-    "id" : "7"
+    "attributes" : [ "object", "external" ],
+    "id" : "8"
   } ]
 }

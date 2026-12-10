@@ -30,11 +30,11 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
   "http://www.w3.org/2002/07/owl#members" : [ {
     "@list" : [ {
-      "@id" : "https://www.w3id.org/DWprov#DatabaseLocation"
+      "@id" : "https://www.w3id.org/dwprov#DatabaseLocation"
     }, {
-      "@id" : "https://www.w3id.org/DWprov#ProvenancePolynomial"
+      "@id" : "https://www.w3id.org/dwprov#ProvenancePolynomial"
     }, {
-      "@id" : "https://www.w3id.org/DWprov#WitnessBase"
+      "@id" : "https://www.w3id.org/dwprov#WitnessBase"
     } ]
   } ]
 }, {
@@ -62,7 +62,7 @@
     "@id" : "http://schema.org/hasPart"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://www.w3id.org/DWprov#DatabaseTuple"
+    "@id" : "https://www.w3id.org/dwprov#DatabaseTuple"
   } ]
 }, {
   "@id" : "_:genid5",
@@ -80,34 +80,34 @@
     "@id" : "http://schema.org/hasPart"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://www.w3id.org/DWprov#DatabaseOperation"
+    "@id" : "https://www.w3id.org/dwprov#DatabaseOperation"
   } ]
 }, {
   "@id" : "_:genid7",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://www.w3id.org/DWprov#hasHowDataProvenance"
+    "@id" : "https://www.w3id.org/dwprov#hasHowDataProvenance"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://www.w3id.org/DWprov#ProvenancePolynomial"
+    "@id" : "https://www.w3id.org/dwprov#ProvenancePolynomial"
   } ]
 }, {
   "@id" : "_:genid8",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://www.w3id.org/DWprov#hasWhereDataProvenance"
+    "@id" : "https://www.w3id.org/dwprov#hasWhereDataProvenance"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://www.w3id.org/DWprov#DatabaseLocation"
+    "@id" : "https://www.w3id.org/dwprov#DatabaseLocation"
   } ]
 }, {
   "@id" : "_:genid9",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://www.w3id.org/DWprov#hasWhyDataProvenance"
+    "@id" : "https://www.w3id.org/dwprov#hasWhyDataProvenance"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://www.w3id.org/DWprov#WitnessBase"
+    "@id" : "https://www.w3id.org/dwprov#WitnessBase"
   } ]
 }, {
   "@id" : "http://purl.obolibrary.org/obo/IAO_0000111",
@@ -376,7 +376,7 @@
     "@value" : "The editor's definition comes from http://www.w3.org/TR/rdf-primer/#rdfvalue"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#",
+  "@id" : "https://www.w3id.org/dwprov#",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/abstract" : [ {
     "@language" : "en",
@@ -403,20 +403,20 @@
     "@value" : "DWprov"
   } ],
   "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
-    "@value" : "DWprov"
+    "@value" : "dwprov"
   } ],
   "http://purl.org/vocab/vann/preferredNamespaceUri" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
-    "@value" : "https://w3id.org/DWprov#"
+    "@value" : "https://w3id.org/dwprov#"
   } ],
   "http://www.w3.org/2002/07/owl#imports" : [ {
     "@id" : "http://www.w3.org/ns/prov-o-20130430"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://www.w3id.org/DWprov/0.1.0"
+    "@id" : "https://www.w3id.org/dwprov/0.1.0"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#DataObject",
+  "@id" : "https://www.w3id.org/dwprov#DataObject",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "A data object is a set of tuples from one or multiple tables."
@@ -431,7 +431,7 @@
     "@id" : "_:genid4"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#DatabaseLocation",
+  "@id" : "https://www.w3id.org/dwprov#DatabaseLocation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "A reference to a location of data within a database"
@@ -445,7 +445,7 @@
     "@id" : "_:genid5"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#DatabaseOperation",
+  "@id" : "https://www.w3id.org/dwprov#DatabaseOperation",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "This class comprises operations such as Join, Union, etc."
@@ -457,7 +457,7 @@
     "@id" : "http://www.w3.org/ns/prov#Activity"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#DatabaseQuery",
+  "@id" : "https://www.w3id.org/dwprov#DatabaseQuery",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "A method to retrieve data from a database"
@@ -478,7 +478,7 @@
     "@id" : "_:genid9"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#DatabaseTuple",
+  "@id" : "https://www.w3id.org/dwprov#DatabaseTuple",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Within a database, a tuple is a set of attribute values. A set of tuples forms a non-empty database table. In a relational database, tuples are ordered by a schema."
@@ -490,7 +490,7 @@
     "@id" : "http://www.w3.org/ns/prov#Entity"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#ProvenancePolynomial",
+  "@id" : "https://www.w3id.org/dwprov#ProvenancePolynomial",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Provenance polynomials (also known as semiring provenance),\nwhich describe how a result is constructed via relational operations\nsuch as joins, unions, or aggregation."
@@ -504,7 +504,7 @@
     "@id" : "_:genid10"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#WitnessBase",
+  "@id" : "https://www.w3id.org/dwprov#WitnessBase",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Witness bases identify minimal sets of input tuples that justify the existence of a result, answering why a result holds."
@@ -518,7 +518,7 @@
     "@id" : "_:genid11"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#_location",
+  "@id" : "https://www.w3id.org/dwprov#_location",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "this is an example for Where provenance"
@@ -527,22 +527,22 @@
     "@value" : "ti_841"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#_query",
+  "@id" : "https://www.w3id.org/dwprov#_query",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "This is an example for the provenance representation of a database query"
   } ],
-  "https://www.w3id.org/DWprov#hasProvenance" : [ {
-    "@id" : "https://www.w3id.org/DWprov#_why"
+  "https://www.w3id.org/dwprov#hasProvenance" : [ {
+    "@id" : "https://www.w3id.org/dwprov#_why"
   } ],
-  "https://www.w3id.org/DWprov#hasWhereDataProvenance" : [ {
-    "@id" : "https://www.w3id.org/DWprov#_location"
+  "https://www.w3id.org/dwprov#hasWhereDataProvenance" : [ {
+    "@id" : "https://www.w3id.org/dwprov#_location"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#_why",
+  "@id" : "https://www.w3id.org/dwprov#_why",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/DWprov#WitnessBase"
+    "@id" : "https://www.w3id.org/dwprov#WitnessBase"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "This is an example for why provenance"
@@ -551,7 +551,7 @@
     "@value" : "{{ti_841},{ti_841},{ti_841}}"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#hasHowDataProvenance",
+  "@id" : "https://www.w3id.org/dwprov#hasHowDataProvenance",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "This property links a result of a database query with the how data provenance information.\nThe how provenance is expected to be a node of type :ProvenancePolynomial containing the provenance information in the form of a string linked by the prov:value data property."
@@ -560,18 +560,18 @@
     "@value" : "hasHowDataProvenance"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/DWprov#ProvenancePolynomial"
+    "@id" : "https://www.w3id.org/dwprov#ProvenancePolynomial"
   }, {
     "@id" : "_:genid1"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://www.w3id.org/DWprov#hasProvenance"
+    "@id" : "https://www.w3id.org/dwprov#hasProvenance"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#hasProvenance",
+  "@id" : "https://www.w3id.org/dwprov#hasProvenance",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/DWprov#DatabaseQuery"
+    "@id" : "https://www.w3id.org/dwprov#DatabaseQuery"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "hasProvenance"
@@ -580,7 +580,7 @@
     "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#hasWhereDataProvenance",
+  "@id" : "https://www.w3id.org/dwprov#hasWhereDataProvenance",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "This property links a result of a database query with the where data provenance information.\nThe where provenance is expected to be a node of type :DatabaseLocation containing the provenance information in the form of a string linked by the prov:value data property."
@@ -589,17 +589,17 @@
     "@value" : "hasWhereDataProvenance"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/DWprov#DatabaseLocation"
+    "@id" : "https://www.w3id.org/dwprov#DatabaseLocation"
   }, {
     "@id" : "_:genid2"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
     "@id" : "http://www.w3.org/ns/prov#atLocation"
   }, {
-    "@id" : "https://www.w3id.org/DWprov#hasProvenance"
+    "@id" : "https://www.w3id.org/dwprov#hasProvenance"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/DWprov#hasWhyDataProvenance",
+  "@id" : "https://www.w3id.org/dwprov#hasWhyDataProvenance",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "This property links a result of a database query with the why data provenance information.\nThe why provenance is expected to be a node of type :WitnessBase containing the provenance information in the form of a string linked by the prov:value data property."
@@ -608,11 +608,11 @@
     "@value" : "hasWhyDataProvenance"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/DWprov#WitnessBase"
+    "@id" : "https://www.w3id.org/dwprov#WitnessBase"
   }, {
     "@id" : "_:genid3"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://www.w3id.org/DWprov#hasProvenance"
+    "@id" : "https://www.w3id.org/dwprov#hasProvenance"
   } ]
 } ]
